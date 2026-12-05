@@ -1,0 +1,1155 @@
+{
+  "clip": "MY OFFER",
+  "input": "MY OFFER DA VINCI EDITED_captioned.mov",
+  "clean": "MY OFFER DA VINCI EDITED.mov",
+  "captions": "MY OFFER DA VINCI EDITED.dpxproj",
+  "effects": [
+    {
+      "fx": "music",
+      "src": "assets/zvuk/muzika-keepin-the-pace.mp3",
+      "vol": -21,
+      "duck": 0.8,
+      "fadeIn": 0.3,
+      "fadeOut": 2
+    },
+    {
+      "fx": "punch",
+      "zoom": 1.18,
+      "cy": 0.4,
+      "at": {
+        "t": 0
+      },
+      "dur": 0.45
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-pass.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 0.16
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-thud.mp3",
+      "align": "peak",
+      "vol": 1,
+      "at": {
+        "t": 0.44
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "overload",
+      "title": "Već si imao",
+      "items": [
+        {
+          "icon": "dumbbell",
+          "label": "Program"
+        },
+        {
+          "icon": "utensils",
+          "label": "Ishrana"
+        },
+        {
+          "icon": "user-check",
+          "label": "Trener"
+        }
+      ],
+      "beats": [
+        {
+          "quote": "imala program treninga",
+          "offset": 0.45
+        },
+        {
+          "quote": "plan ishrane trenera"
+        },
+        {
+          "quote": "trenera"
+        },
+        {
+          "quote": "trenera",
+          "offset": 0.5
+        }
+      ],
+      "at": {
+        "quote": "imala program treninga",
+        "offset": 0.1
+      },
+      "until": {
+        "t": 4.08
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "imala program treninga",
+        "offset": 0.5
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -10,
+      "at": {
+        "quote": "plan ishrane trenera"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -9,
+      "at": {
+        "quote": "trenera"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-quick.mp3",
+      "align": "peak",
+      "vol": -15,
+      "at": {
+        "quote": "trenera",
+        "offset": 0.5
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-thud.mp3",
+      "align": "peak",
+      "vol": -1,
+      "at": {
+        "quote": "trenera",
+        "offset": 0.75
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Problem je *pristup*",
+      "at": {
+        "quote": "najveći problem"
+      },
+      "until": {
+        "quote": "i zato želim",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "najveći problem"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Moj *pristup*",
+      "at": {
+        "quote": "zašto je moj pristup",
+        "offset": 0.1
+      },
+      "until": {
+        "quote": "kad nas uhvati",
+        "offset": -0.05
+      },
+      "crown": "hang"
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-soft.mp3",
+      "align": "peak",
+      "vol": -3,
+      "trim": 1.2,
+      "at": {
+        "quote": "zašto je moj pristup"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-shine.mp3",
+      "align": "peak",
+      "vol": -12,
+      "at": {
+        "quote": "pristup najbolji"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Sve ili *ništa*",
+      "at": {
+        "quote": "ili sve ili ništa"
+      },
+      "until": {
+        "quote": "da okrenemo",
+        "offset": 0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "ili sve ili ništa"
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "spin",
+      "beats": [
+        {
+          "quote": "za 180 stepeni"
+        }
+      ],
+      "at": {
+        "quote": "okrenemo sve",
+        "offset": -0.1
+      },
+      "until": {
+        "quote": "celokupna nova",
+        "offset": -0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whip.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "quote": "za 180 stepeni",
+        "offset": 0.25
+      }
+    },
+    {
+      "fx": "habitgrid",
+      "mode": "week",
+      "beats": [
+        {
+          "quote": "nova ishrana"
+        },
+        {
+          "quote": "pet treninga nedeljno"
+        },
+        {
+          "quote": "od ponedeljka"
+        }
+      ],
+      "at": {
+        "quote": "celokupna nova",
+        "offset": 0
+      },
+      "until": {
+        "quote": "ali problem kod motivacije",
+        "offset": 0.15
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -12,
+      "at": {
+        "quote": "nova ishrana"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -12,
+      "at": {
+        "quote": "pet treninga nedeljno"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-toast.mp3",
+      "align": "peak",
+      "vol": -14,
+      "at": {
+        "quote": "od ponedeljka",
+        "offset": 0.15
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "feelings",
+      "title": "Motivacija",
+      "beats": [
+        {
+          "quote": "je osećanje"
+        },
+        {
+          "quote": "da osećanja",
+          "offset": 0.1
+        }
+      ],
+      "at": {
+        "quote": "problem kod motivacije",
+        "offset": 0.1
+      },
+      "until": {
+        "t": 29.66
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Dođu i *prođu*",
+      "pos": "auto",
+      "at": {
+        "t": 29.75
+      },
+      "until": {
+        "t": 31
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "dođu"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-quick.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "quote": "i prođu"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Ostaje samo *rutina*",
+      "crown": true,
+      "at": {
+        "quote": "jedino što ostaje",
+        "offset": 0.2
+      },
+      "until": {
+        "quote": "razmisli o pranju",
+        "offset": -0.1
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "brush",
+      "beats": [
+        {
+          "quote": "zuba ujutru"
+        },
+        {
+          "quote": "i uveče",
+          "n": 1,
+          "offset": 0.25
+        },
+        {
+          "quote": "napravio rutinu"
+        }
+      ],
+      "at": {
+        "quote": "pranju zuba",
+        "offset": -0.3
+      },
+      "until": {
+        "quote": "nadam se",
+        "offset": -0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-toothbrush.mp3",
+      "align": "peak",
+      "vol": -20,
+      "trim": 1.6,
+      "at": {
+        "quote": "pranju zuba"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "zuba ujutru"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -10,
+      "at": {
+        "quote": "i uveče",
+        "n": 1,
+        "offset": 0.25
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-success.mp3",
+      "align": "peak",
+      "vol": -21,
+      "at": {
+        "quote": "napravio rutinu"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Šta možeš *sada*",
+      "at": {
+        "quote": "šta možeš da uradiš sada"
+      },
+      "until": {
+        "quote": "jer kod mene",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "šta možeš da uradiš sada"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Ne jedan plan|nego *mnogo*",
+      "beats": [
+        {
+          "quote": "jedan plan ishrane",
+          "n": 1
+        },
+        {
+          "quote": "dobijaš ih mnogo"
+        }
+      ],
+      "at": {
+        "quote": "jedan plan ishrane",
+        "n": 1,
+        "offset": -0.05
+      },
+      "until": {
+        "quote": "svaki sledeći",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "jedan plan ishrane",
+        "n": 1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-mouth.mp3",
+      "align": "peak",
+      "vol": -18,
+      "trim": 0.5,
+      "at": {
+        "quote": "dobijaš ih mnogo",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "stairs",
+      "title": "Korak po korak",
+      "pos": "center",
+      "allowFace": true,
+      "items": [
+        {
+          "text": "Plan 1"
+        },
+        {
+          "text": "Plan 2"
+        },
+        {
+          "text": "Plan 3"
+        },
+        {
+          "text": "Plan 4"
+        },
+        {
+          "text": "Plan 5"
+        }
+      ],
+      "beats": [
+        {
+          "quote": "nadogradnja od prethodnog"
+        },
+        {
+          "quote": "od prethodnog i"
+        },
+        {
+          "quote": "i tako idemo"
+        },
+        {
+          "quote": "korak po korak"
+        },
+        {
+          "quote": "po korak ali",
+          "offset": 0.2
+        },
+        {
+          "quote": "mala ali primetna",
+          "offset": 0.1
+        }
+      ],
+      "at": {
+        "quote": "program treninga nadogradnja",
+        "offset": 0.15
+      },
+      "until": {
+        "quote": "u odnosu na prethodni",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-jump.mp3",
+      "align": "peak",
+      "vol": -21,
+      "at": {
+        "quote": "nadogradnja od prethodnog"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-jump.mp3",
+      "align": "peak",
+      "vol": -21,
+      "at": {
+        "quote": "od prethodnog i"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-jump.mp3",
+      "align": "peak",
+      "vol": -20,
+      "at": {
+        "quote": "i tako idemo"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-jump.mp3",
+      "align": "peak",
+      "vol": -20,
+      "at": {
+        "quote": "korak po korak"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-jump.mp3",
+      "align": "peak",
+      "vol": -19,
+      "at": {
+        "quote": "po korak ali",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-success.mp3",
+      "align": "peak",
+      "vol": -18,
+      "at": {
+        "quote": "mala ali primetna",
+        "offset": 0.35
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-shine.mp3",
+      "align": "peak",
+      "vol": -10,
+      "at": {
+        "quote": "primetna promena"
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "walk",
+      "from": 0,
+      "to": 5000,
+      "to2": 5500,
+      "unit": "koraka",
+      "beats": [
+        {
+          "quote": "5000 koraka"
+        },
+        {
+          "quote": "je 5500"
+        }
+      ],
+      "at": {
+        "quote": "prost primer",
+        "offset": 0.1
+      },
+      "until": {
+        "quote": "ako uopšte",
+        "offset": 0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "5000 koraka",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-toast.mp3",
+      "align": "peak",
+      "vol": -14,
+      "at": {
+        "quote": "je 5500",
+        "offset": 0.3
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "lift",
+      "sub": "nedeljno",
+      "beats": [
+        {
+          "quote": "jednim treningom nedeljno"
+        }
+      ],
+      "at": {
+        "quote": "krećemo sa jednim",
+        "offset": -0.3
+      },
+      "until": {
+        "quote": "da ti pogledaš",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "jednim treningom nedeljno"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Realno, ovo *mogu*",
+      "at": {
+        "quote": "i kažeš"
+      },
+      "until": {
+        "quote": "jer je bolje",
+        "offset": 0.5
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "realno ovo mogu"
+      }
+    },
+    {
+      "fx": "habitgrid",
+      "title": "Četiri meseca",
+      "rows": [
+        {
+          "label": "1 trening nedeljno, 4 meseca",
+          "weeks": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "4 treninga nedeljno, 1 mesec",
+          "weeks": [
+            4,
+            4,
+            4,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "quote": "jedan trening nedeljno četiri"
+        },
+        {
+          "quote": "jedan mesec po četiri"
+        },
+        {
+          "quote": "resto tri meseca",
+          "offset": 0.1
+        }
+      ],
+      "at": {
+        "quote": "jedan trening nedeljno četiri",
+        "offset": -0.3
+      },
+      "until": {
+        "quote": "bleje",
+        "offset": 0.9
+      },
+      "strikeRow": 1
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-denied.mp3",
+      "align": "peak",
+      "vol": -21,
+      "at": {
+        "quote": "resto tri meseca",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-soft.mp3",
+      "align": "peak",
+      "vol": -3,
+      "trim": 1.2,
+      "at": {
+        "quote": "jedan trening nedeljno četiri"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-soft.mp3",
+      "align": "peak",
+      "vol": -3,
+      "trim": 1.2,
+      "at": {
+        "quote": "jedan mesec po četiri"
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "coach",
+      "title": "Saradnja",
+      "beats": [
+        {
+          "quote": "sa mnom saradnju",
+          "offset": 0.2
+        },
+        {
+          "quote": "zapravo bitno"
+        }
+      ],
+      "at": {
+        "quote": "uz to dobiješ",
+        "offset": 0.05
+      },
+      "until": {
+        "quote": "mnogo stvari na internetu",
+        "offset": 0.15
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-thud.mp3",
+      "align": "peak",
+      "vol": -1,
+      "at": {
+        "quote": "sa mnom saradnju",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-shine.mp3",
+      "align": "peak",
+      "vol": -10,
+      "at": {
+        "quote": "zapravo bitno"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Nije *realna* slika",
+      "at": {
+        "quote": "nije baš realna slika"
+      },
+      "until": {
+        "quote": "a ako ne želiš",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "nije baš realna slika"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-thud.mp3",
+      "align": "peak",
+      "vol": -3,
+      "at": {
+        "quote": "realna slika",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Ti samo *prati*",
+      "at": {
+        "quote": "ja ću ti samo"
+      },
+      "until": {
+        "quote": "zato je toliko",
+        "offset": 0.25
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Ti javljaš kako ide|Plan se prilagođava *TEBI*",
+      "beats": [
+        {
+          "quote": "mi javljaš kako plan ide"
+        },
+        {
+          "quote": "prilagođavaju tebi"
+        },
+        {
+          "quote": "tebi i onome"
+        }
+      ],
+      "at": {
+        "quote": "aktivna saradnja",
+        "offset": 0.2
+      },
+      "until": {
+        "quote": "i pošto su te",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "mi javljaš kako plan ide"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-pop-ui.mp3",
+      "align": "peak",
+      "vol": -10,
+      "at": {
+        "quote": "tebi i onome"
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Male promene se *prate*",
+      "at": {
+        "quote": "promene realno male",
+        "offset": -0.2
+      },
+      "until": {
+        "quote": "da se prate",
+        "offset": 0
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "promene realno male"
+      }
+    },
+    {
+      "fx": "card",
+      "src": "assets/linkedin-hero-cenzurisano.png",
+      "maxW": 900,
+      "maxH": 600,
+      "tilt": -1.5,
+      "at": {
+        "quote": "da se prate",
+        "offset": 0.1
+      },
+      "until": {
+        "quote": "softverskim inženjerstvom",
+        "offset": -0.1
+      },
+      "allowFace": true,
+      "pos": "center"
+    },
+    {
+      "fx": "card",
+      "src": "assets/linkedin-iskustvo-cenzurisano.png",
+      "allowFace": true,
+      "pos": "center",
+      "maxW": 880,
+      "maxH": 980,
+      "tilt": 1.5,
+      "at": {
+        "quote": "softverskim inženjerstvom",
+        "offset": -0.1
+      },
+      "until": {
+        "quote": "koju ti sve",
+        "offset": 0.25
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-pass.mp3",
+      "align": "peak",
+      "vol": -17,
+      "at": {
+        "quote": "da se prate",
+        "offset": 0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-whoosh-pass.mp3",
+      "align": "peak",
+      "vol": -18,
+      "at": {
+        "quote": "softverskim inženjerstvom",
+        "offset": -0.1
+      }
+    },
+    {
+      "fx": "figure",
+      "scene": "phone",
+      "title": "Tvoja platforma",
+      "lineLabel": "Tvoj napredak",
+      "beats": [
+        {
+          "quote": "možeš da upisuješ"
+        },
+        {
+          "quote": "crno na belo"
+        },
+        {
+          "quote": "da napreduješ",
+          "offset": 0.2
+        }
+      ],
+      "at": {
+        "quote": "koju ti sve",
+        "offset": 0.3
+      },
+      "until": {
+        "quote": "ako ti se sviđa",
+        "offset": -0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 116.9
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 117.77
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 118.65
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 119.52
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 120.39
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 121.27
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-click.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "t": 122.14
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-toast.mp3",
+      "align": "peak",
+      "vol": -14,
+      "at": {
+        "quote": "crno na belo"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-shine.mp3",
+      "align": "peak",
+      "vol": -9,
+      "at": {
+        "quote": "da napreduješ",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "kinetic",
+      "text": "Postepen|Planski|*1%* bolje",
+      "beats": [
+        {
+          "quote": "postepen"
+        },
+        {
+          "quote": "planski"
+        },
+        {
+          "quote": "1% bolje"
+        }
+      ],
+      "at": {
+        "quote": "postepen",
+        "offset": -0.05
+      },
+      "until": {
+        "quote": "napiši rutina",
+        "offset": -0.3
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -6,
+      "at": {
+        "quote": "postepen"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -5,
+      "at": {
+        "quote": "planski"
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/sfx-snap.mp3",
+      "align": "peak",
+      "vol": -4,
+      "at": {
+        "quote": "1% bolje"
+      }
+    },
+    {
+      "fx": "title",
+      "label": "Tvoj prvi korak",
+      "text": "Napiši „Rutina“ u DM",
+      "crown": "hang",
+      "bg": "full",
+      "pos": 1270,
+      "labelY": 420,
+      "allowFace": true,
+      "at": {
+        "quote": "napiši rutina",
+        "offset": -0.2
+      },
+      "until": {
+        "t": 134
+      }
+    }
+  ]
+}

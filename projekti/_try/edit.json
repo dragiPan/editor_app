@@ -1,0 +1,51 @@
+{
+  "clip": "_try",
+  "input": "ulaz.mp4",
+  "effects": [
+    {
+      "at": {
+        "t": 3
+      },
+      "fx": "transition",
+      "type": "push",
+      "dir": "up"
+    },
+    {
+      "at": {
+        "t": 0.3
+      },
+      "fx": "label",
+      "text": "Moja rutina",
+      "dur": 2.2
+    },
+    {
+      "at": {
+        "t": 3.4
+      },
+      "fx": "spotlight",
+      "box": [
+        300,
+        560,
+        480,
+        480
+      ],
+      "label": "Pogledaj ovde",
+      "dur": 2.2
+    },
+    {
+      "at": {
+        "t": 4.2
+      },
+      "fx": "freeze",
+      "dur": 1
+    },
+    {
+      "at": {
+        "t": 2.85
+      },
+      "fx": "sfx",
+      "gen": "whoosh",
+      "vol": -12
+    }
+  ]
+}

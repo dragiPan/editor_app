@@ -1,0 +1,647 @@
+[
+  {
+    "file": "assets/knjige/atomic-habits.jpg",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "license": "omot knjige (Google Books); prikaz knjige o kojoj se govori",
+    "source": "https://books.google.com/books?vid=ISBN9781473537804",
+    "url": "https://books.google.com/books/content?vid=ISBN9781473537804&printsec=frontcover&img=1&zoom=1&fife=w1400",
+    "provider": "openlibrary",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/zvuk/whoosh-test.mp3",
+    "title": "Deep Whoosh #1",
+    "author": "Kinoton",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/Kinoton/sounds/351256",
+    "url": "https://cdn.freesound.org/previews/351/351256_2247456-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/zvuk/whoosh-swipe.mp3",
+    "title": "Swipe Whoosh",
+    "author": "qubodup",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/qubodup/sounds/60007",
+    "url": "https://cdn.freesound.org/previews/60/60007_71257-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/zvuk/whoosh-air.mp3",
+    "title": "Swosh swoosh whoosh air sound, free, high quality",
+    "author": "qubodup",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/qubodup/sounds/60026",
+    "url": "https://cdn.freesound.org/previews/60/60026_71257-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/zvuk/camera-shutter.mp3",
+    "title": "Camera Shutter",
+    "author": "roachpowder",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/roachpowder/sounds/170229",
+    "url": "https://cdn.freesound.org/previews/170/170229_3133582-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/zvuk/paper-flip.mp3",
+    "title": "paper flip 1.wav",
+    "author": "gynation",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/gynation/sounds/82377",
+    "url": "https://cdn.freesound.org/previews/82/82377_605154-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/zvuk/muzika-beautiful-motivate-ambient.mp3",
+    "title": "Beautiful Motivate Ambient",
+    "license": "CC BY 3.0 (navesti autora u opisu objave)",
+    "source": "https://www.jamendo.com/track/1670560",
+    "url": "https://prod-1.storage.jamendo.com/?trackid=1670560&format=mp32",
+    "provider": "jamendo",
+    "date": "2026-11-06",
+    "author": "Soundrider/Dope"
+  },
+  {
+    "file": "assets/zvuk/muzika-keys-cc0.mp3",
+    "title": "2020-04-12 Keys",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/s/514469/",
+    "url": "https://cdn.freesound.org/previews/514/514469_8462944-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/zvuk/muzika-flashlight.mp3",
+    "title": "Flashlight (Version I) - 100% loopable",
+    "license": "CC BY 4.0 (navesti autora)",
+    "source": "https://freesound.org/s/610747/",
+    "url": "https://cdn.freesound.org/previews/610/610747_6738752-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/ikonice/lucide/bike.svg",
+    "title": "bike",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/bike.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/bike.svg",
+    "provider": "lucide",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/ikonice/lucide/trophy.svg",
+    "title": "trophy",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/trophy.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/trophy.svg",
+    "provider": "lucide",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/ikonice/lucide/footprints.svg",
+    "title": "footprints",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/footprints.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/footprints.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/battery-low.svg",
+    "title": "battery-low",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/battery-low.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/battery-low.svg",
+    "provider": "lucide",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/ikonice/lucide/circle.svg",
+    "title": "circle",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/circle.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/circle.svg",
+    "provider": "lucide",
+    "date": "2026-11-06"
+  },
+  {
+    "file": "assets/ikonice/lucide/moon.svg",
+    "title": "moon",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/moon.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/moon.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/dumbbell.svg",
+    "title": "dumbbell",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/dumbbell.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/dumbbell.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/zvuk/muzika-inhale-part-2.mp3",
+    "title": "Inhale Part 2",
+    "license": "CC BY 3.0",
+    "source": "https://www.jamendo.com/track/1264971",
+    "url": "https://prod-1.storage.jamendo.com/?trackid=1264971&format=mp32",
+    "provider": "jamendo",
+    "date": "2026-11-06",
+    "author": "Peter Rudenko"
+  },
+  {
+    "file": "assets/zvuk/muzika-horizon.mp3",
+    "title": "Horizon",
+    "license": "CC BY 4.0 (navesti autora u opisu objave)",
+    "source": "https://freesound.org/s/509740/",
+    "url": "https://cdn.freesound.org/previews/509/509740_7038073-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-06",
+    "author": "Andrewkn"
+  },
+  {
+    "file": "assets/ikonice/lucide/user-check.svg",
+    "title": "user-check",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/user-check.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/user-check.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/flame.svg",
+    "title": "flame",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/flame.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/flame.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/calendar-days.svg",
+    "title": "calendar-days",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/calendar-days.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/calendar-days.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/graduation-cap.svg",
+    "title": "graduation-cap",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/graduation-cap.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/graduation-cap.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/smartphone.svg",
+    "title": "smartphone",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/smartphone.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/smartphone.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/refresh-cw.svg",
+    "title": "refresh-cw",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/refresh-cw.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/refresh-cw.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/message-circle.svg",
+    "title": "message-circle",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/message-circle.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/message-circle.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/tabler/dental.svg",
+    "title": "dental",
+    "license": "MIT (Tabler Icons)",
+    "source": "https://cdn.jsdelivr.net/npm/@tabler/icons@3.24.0/icons/outline/dental.svg",
+    "url": "https://cdn.jsdelivr.net/npm/@tabler/icons@3.24.0/icons/outline/dental.svg",
+    "provider": "tabler",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/layers.svg",
+    "title": "layers",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/layers.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/layers.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/trending-up.svg",
+    "title": "trending-up",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/trending-up.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/trending-up.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/utensils.svg",
+    "title": "utensils",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/utensils.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/utensils.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/sun.svg",
+    "title": "sun",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/sun.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/sun.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/clipboard-list.svg",
+    "title": "clipboard-list",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/clipboard-list.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/clipboard-list.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/repeat.svg",
+    "title": "repeat",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/repeat.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/repeat.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/zvuk/muzika-chill-background-4.mp3",
+    "title": "chill background music #4",
+    "license": "CC BY 4.0 (navesti autora u opisu objave)",
+    "source": "https://freesound.org/people/ZHR%C3%98/sounds/817498/",
+    "url": "https://cdn.freesound.org/previews/817/817498_10859468-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "ZHRØ"
+  },
+  {
+    "file": "assets/zvuk/muzika-sunny-radiance.mp3",
+    "title": "Sunny Radiance",
+    "license": "CC BY 4.0 (navesti autora u opisu objave)",
+    "source": "https://freesound.org/people/ViraMiller/sounds/746676/",
+    "url": "https://cdn.freesound.org/previews/746/746676_16085323-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "ViraMiller"
+  },
+  {
+    "file": "assets/zvuk/sfx-whoosh-soft.mp3",
+    "title": "Little Whoosh 2",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/ch_ase/sounds/423799/",
+    "url": "https://cdn.freesound.org/previews/423/423799_3982955-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "ch_ase"
+  },
+  {
+    "file": "assets/zvuk/sfx-whoosh-quick.mp3",
+    "title": "quick woosh",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/florianreichelt/sounds/683101/",
+    "url": "https://cdn.freesound.org/previews/683/683101_6253486-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "florianreichelt"
+  },
+  {
+    "file": "assets/zvuk/sfx-whoosh-pass.mp3",
+    "title": "Whoosh Fast Pass-By",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/Qvantor/sounds/877978/",
+    "url": "https://cdn.freesound.org/previews/877/877978_19512113-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "Qvantor"
+  },
+  {
+    "file": "assets/zvuk/sfx-whip.mp3",
+    "title": "Whoosh For Whip Zoom",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/BennettFilmTeacher/sounds/486234/",
+    "url": "https://cdn.freesound.org/previews/486/486234_7254895-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "BennettFilmTeacher"
+  },
+  {
+    "file": "assets/zvuk/sfx-click.mp3",
+    "title": "UI Button Click",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/benzix2/sounds/467951/",
+    "url": "https://cdn.freesound.org/previews/467/467951_6769414-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "benzix2"
+  },
+  {
+    "file": "assets/zvuk/sfx-click-2.mp3",
+    "title": "UI_Click",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/finix473/sounds/546974/",
+    "url": "https://cdn.freesound.org/previews/546/546974_12153167-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "finix473"
+  },
+  {
+    "file": "assets/zvuk/sfx-pop-mouth.mp3",
+    "title": "A soft mouth pop",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/OZ%C3%98NA/sounds/721073/",
+    "url": "https://cdn.freesound.org/previews/721/721073_15644292-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "OZØNA"
+  },
+  {
+    "file": "assets/zvuk/sfx-pop-ui.mp3",
+    "title": "UI Pop-up Open",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/Qvantor/sounds/878253/",
+    "url": "https://cdn.freesound.org/previews/878/878253_19512113-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "Qvantor"
+  },
+  {
+    "file": "assets/zvuk/sfx-snap.mp3",
+    "title": "Soft Two-Finger Snap",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/jackieAZ/sounds/388958/",
+    "url": "https://cdn.freesound.org/previews/388/388958_4385633-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "jackieAZ"
+  },
+  {
+    "file": "assets/zvuk/sfx-toast.mp3",
+    "title": "UI Toast Notification",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/Qvantor/sounds/878254/",
+    "url": "https://cdn.freesound.org/previews/878/878254_19512113-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "Qvantor"
+  },
+  {
+    "file": "assets/zvuk/sfx-success.mp3",
+    "title": "GASP_Chimes_Success_4",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/Rob_Marion/sounds/541985/",
+    "url": "https://cdn.freesound.org/previews/541/541985_6856600-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "Rob_Marion"
+  },
+  {
+    "file": "assets/zvuk/sfx-shine.mp3",
+    "title": "Shine Chime",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/Qvantor/sounds/879797/",
+    "url": "https://cdn.freesound.org/previews/879/879797_19512113-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "Qvantor"
+  },
+  {
+    "file": "assets/zvuk/sfx-riser.mp3",
+    "title": "Riser sound effect short",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/syntheffects/sounds/685256/",
+    "url": "https://cdn.freesound.org/previews/685/685256_12265588-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "syntheffects"
+  },
+  {
+    "file": "assets/zvuk/sfx-riser-hit.mp3",
+    "title": "Riser Hit sfx 072",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/AudioPapkin/sounds/746707/",
+    "url": "https://cdn.freesound.org/previews/746/746707_8698658-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "AudioPapkin"
+  },
+  {
+    "file": "assets/zvuk/sfx-toothbrush.mp3",
+    "title": "toothbrush.wav",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/13FPanska_Piskac_Jan/sounds/378618/",
+    "url": "https://cdn.freesound.org/previews/378/378618_7020146-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "13FPanska_Piskac_Jan"
+  },
+  {
+    "file": "assets/zvuk/sfx-jump.mp3",
+    "title": "SFX_Jump_39",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/jalastram/sounds/386658/",
+    "url": "https://cdn.freesound.org/previews/386/386658_3905081-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "jalastram"
+  },
+  {
+    "file": "assets/zvuk/sfx-thud.mp3",
+    "title": "Soft Impact - Pillow Hit",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/KoimeMatsuchiya/sounds/872227/",
+    "url": "https://cdn.freesound.org/previews/872/872227_19256798-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "KoimeMatsuchiya"
+  },
+  {
+    "file": "assets/ikonice/lucide/circle-check.svg",
+    "title": "circle-check",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/circle-check.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/circle-check.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/calendar.svg",
+    "title": "calendar",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/calendar.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/calendar.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/ikonice/lucide/lightbulb.svg",
+    "title": "lightbulb",
+    "license": "ISC (Lucide)",
+    "source": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/lightbulb.svg",
+    "url": "https://cdn.jsdelivr.net/npm/lucide-static@0.460.0/icons/lightbulb.svg",
+    "provider": "lucide",
+    "date": "2026-11-19"
+  },
+  {
+    "file": "assets/zvuk/muzika-keepin-the-pace.mp3",
+    "title": "Lofi - keepin the pace.wav",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/noel.wav/sounds/680399/",
+    "url": "https://cdn.freesound.org/previews/680/680399_13511351-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "noel.wav"
+  },
+  {
+    "file": "assets/zvuk/sfx-denied.mp3",
+    "title": "Access Denied",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/suntemple/sounds/249300/",
+    "url": "https://cdn.freesound.org/previews/249/249300_4404552-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "suntemple"
+  },
+  {
+    "file": "assets/zvuk/sfx-negative.mp3",
+    "title": "negative_beeps.wav",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/themusicalnomad/sounds/253886/",
+    "url": "https://cdn.freesound.org/previews/253/253886_3169537-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-11-19",
+    "author": "themusicalnomad"
+  },
+  {
+    "file": "assets/slike/integralni-keks.jpg",
+    "title": "Вівсяне печиво - 20260220 102051.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%96%D0%B2%D1%81%D1%8F%D0%BD%D0%B5_%D0%BF%D0%B5%D1%87%D0%B8%D0%B2%D0%BE_-_20260220_102051.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%D0%92%D1%96%D0%B2%D1%81%D1%8F%D0%BD%D0%B5_%D0%BF%D0%B5%D1%87%D0%B8%D0%B2%D0%BE_-_20260220_102051.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "provider": "wikimedia",
+    "date": "2026-12-02",
+    "author": "Микола Василечко"
+  },
+  {
+    "file": "assets/slike/urme.jpg",
+    "title": "Palm Magehul.jpg",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palm_Magehul.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Palm_Magehul.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "provider": "wikimedia",
+    "date": "2026-12-02",
+    "author": "ד\"ר יעל ויילר ישראל ,יעל י"
+  },
+  {
+    "file": "assets/slike/kikiriki-puter.jpg",
+    "title": "Peanut Butter (7104016311).jpg",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peanut_Butter_(7104016311).jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Peanut_Butter_%287104016311%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "provider": "wikimedia",
+    "date": "2026-12-02",
+    "author": "Denise Krebs from Manama, Bahrain"
+  },
+  {
+    "file": "assets/slike/musli.jpg",
+    "title": "Yoghurt with müsli as an evening snack at home.jpg",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yoghurt_with_m%C3%BCsli_as_an_evening_snack_at_home.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Yoghurt_with_m%C3%BCsli_as_an_evening_snack_at_home.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "provider": "wikimedia",
+    "date": "2026-12-02",
+    "author": "JIP"
+  },
+  {
+    "file": "assets/slike/cedjeni-sok.jpg",
+    "title": "Orange juice 1 edit1.jpg",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Orange_juice_1_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "provider": "wikimedia",
+    "date": "2026-12-02",
+    "author": "Agency of the United States Department of Agriculture\nEdited Version by: Arad"
+  },
+  {
+    "file": "assets/slike/wellness-keks-pakovanje.jpg",
+    "title": "Wellness komadići crne čokolade 210 g (Bambi), prednja strana pakovanja",
+    "license": "CC BY-SA 3.0 (fotografija); pakovanje je zaštićeni znak Bambi, prikaz u komentaru",
+    "source": "https://world.openfoodfacts.org/product/8600043005059",
+    "url": "https://images.openfoodfacts.org/images/products/860/004/300/5059/front_sr.17.full.jpg",
+    "provider": "openfoodfacts",
+    "date": "2026-12-02",
+    "author": "Open Food Facts contributors",
+    "note": "nutritivne vrednosti na 100 g: 1897 kJ / 453 kcal, masti 18 g (zasićene 8,4), UH 58 g (šećeri 27), vlakna 8,7, proteini 9,9, so 0,61 (isto na metro.rs)"
+  },
+  {
+    "file": "assets/broll/ovsene.mp4",
+    "title": "a bowl of oats being poured into a bowl",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/video/a-bowl-of-oats-being-poured-into-a-bowl-28484127/",
+    "url": "https://videos.pexels.com/video-files/28484127/12395526_1920_1080_25fps.mp4",
+    "provider": "pexels",
+    "date": "2026-12-02",
+    "author": ""
+  },
+  {
+    "file": "assets/broll/protein.mp4",
+    "title": "man shaking a tumbler",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/video/man-shaking-a-tumbler-4945360/",
+    "url": "https://videos.pexels.com/video-files/4945360/4945360-uhd_4096_2160_24fps.mp4",
+    "provider": "pexels",
+    "date": "2026-12-02",
+    "author": ""
+  },
+  {
+    "file": "assets/broll/voce.mp4",
+    "title": "video of person putting strawberry on an oatmeal",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/video/video-of-person-putting-strawberry-on-an-oatmeal-4725765/",
+    "url": "https://videos.pexels.com/video-files/4725765/4725765-hd_1080_1920_25fps.mp4",
+    "provider": "pexels",
+    "date": "2026-12-02",
+    "author": ""
+  },
+  {
+    "file": "assets/broll/dodaci.mp4",
+    "title": "a person putting a chocolate syrup on a granola cereals",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/video/a-person-putting-a-chocolate-syrup-on-a-granola-cereals-6269003/",
+    "url": "https://videos.pexels.com/video-files/6269003/6269003-hd_1080_2048_25fps.mp4",
+    "provider": "pexels",
+    "date": "2026-12-02",
+    "author": ""
+  }
+]

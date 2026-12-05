@@ -1,0 +1,125 @@
+{
+  "clip": "_test",
+  "input": "ulaz.mp4",
+  "captions": "titlovi.dpxproj",
+  "effects": [
+    {
+      "fx": "title",
+      "text": "Treniraš, a nema napretka?",
+      "label": "Intenzitet",
+      "crown": "hang",
+      "at": {
+        "quote": "treniram dve godine"
+      },
+      "dur": 3.2
+    },
+    {
+      "fx": "sfx",
+      "gen": "whoosh",
+      "at": {
+        "quote": "treniram dve godine"
+      },
+      "offset": -0.15,
+      "vol": -14
+    },
+    {
+      "fx": "transition",
+      "type": "crown-wipe",
+      "at": {
+        "t": 6
+      }
+    },
+    {
+      "fx": "card",
+      "src": "assets/knjige/atomic-habits.jpg",
+      "caption": "Atomic Habits · James Clear",
+      "at": {
+        "quote": "faca dok radiš vežbu"
+      },
+      "dur": 3
+    },
+    {
+      "fx": "keyword",
+      "text": "Intenzitet",
+      "at": {
+        "quote": "zahteva intenzitet",
+        "edge": "end"
+      },
+      "dur": 1.8
+    },
+    {
+      "fx": "sfx",
+      "gen": "pop",
+      "at": {
+        "quote": "zahteva intenzitet",
+        "edge": "end"
+      },
+      "vol": -12
+    },
+    {
+      "fx": "transition",
+      "type": "dip",
+      "at": {
+        "t": 13
+      }
+    },
+    {
+      "fx": "number",
+      "to": 84.6,
+      "decimals": 1,
+      "unit": "kg",
+      "label": "Posle 12 nedelja",
+      "at": {
+        "t": 10.2
+      },
+      "dur": 2.6
+    },
+    {
+      "fx": "list",
+      "title": "Za rast",
+      "items": [
+        {
+          "text": "Radna serija do otkaza",
+          "at": {
+            "quote": "radnu seriju"
+          }
+        },
+        {
+          "text": "Intenzitet se vidi na licu",
+          "at": {
+            "quote": "očekuješ da rasteš"
+          }
+        }
+      ],
+      "at": {
+        "quote": "radiš radnu seriju",
+        "offset": -0.4
+      },
+      "until": {
+        "t": 19.6
+      }
+    },
+    {
+      "fx": "endcard",
+      "dur": 2
+    },
+    {
+      "fx": "sfx",
+      "gen": "shimmer",
+      "at": {
+        "t": 20
+      },
+      "vol": -16
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/whoosh-test.mp3",
+      "align": "peak",
+      "trim": 1.5,
+      "vol": -14,
+      "at": {
+        "t": 6
+      }
+    }
+  ]
+}

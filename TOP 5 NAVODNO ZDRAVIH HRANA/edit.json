@@ -1,0 +1,126 @@
+{
+  "clip": "TOP 5 NAVODNO ZDRAVIH HRANA",
+  "input": "TOP 5 NAVODNO ZDRAVIH HRANA BASED EDITED_captioned.mov",
+  "clean": "TOP 5 NAVODNO ZDRAVIH HRANA BASED EDITED.mov",
+  "captions": "TOP 5 NAVODNO ZDRAVIH HRANA BASED EDITED.dpxproj",
+  "remove": [
+    { "from": 123.067, "to": 124.1, "note": "greska pred brojem 5 („prost ne vidim sto i“): praznina u titlovima" }
+  ],
+  "effects": [
+    { "fx": "punch", "zoom": 1.16, "cy": 0.4, "at": { "t": 0 }, "dur": 0.45 },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-pass.mp3", "align": "peak", "vol": -16, "at": { "t": 0.16 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-thud.mp3", "align": "peak", "vol": -2, "at": { "t": 0.44 } },
+
+    {
+      "fx": "handcut",
+      "src": "izlaz/saka",
+      "words": ["TOP *5*", "NAVODNO", "ZDRAVIH", "HRANA"],
+      "sub": "(koje ti zapravo odmažu da smršaš)",
+      "beats": [{ "t": 3.56 }, { "t": 3.76 }, { "t": 4.26 }, { "t": 4.62 }, { "t": 4.98 }, { "t": 6.02 }],
+      "at": { "t": 3.0334 },
+      "until": { "t": 7.2 }
+    },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-snap.mp3", "align": "peak", "vol": -12, "at": { "t": 3.05 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-soft.mp3", "align": "peak", "vol": -14, "at": { "t": 3.4 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-pop-ui.mp3", "align": "peak", "vol": -11, "at": { "t": 3.6 } },
+
+    {
+      "fx": "foodcard", "num": 1, "name": "Integralne grickalice", "src": "assets/slike/integralni-keks.jpg", "focus": [0.5, 0.45],
+      "beats": [{ "quote": "BROJ JEDAN", "n": 1, "offset": 0.26 }, { "quote": "INTEGRALNE GRICKALICE" }],
+      "at": { "t": 7.05 }, "until": { "quote": "INTEGRALNE GRICKALICE", "edge": "end", "offset": 0.3 }
+    },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-quick.mp3", "align": "peak", "vol": -14, "at": { "t": 7.08 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-thud.mp3", "align": "peak", "vol": -4, "at": { "quote": "BROJ JEDAN", "n": 1, "offset": 0.3 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-pop-ui.mp3", "align": "peak", "vol": -12, "at": { "quote": "INTEGRALNE GRICKALICE", "offset": 0.05 } },
+
+    {
+      "fx": "figure", "scene": "fight", "src": "assets/slike/wellness-keks-pakovanje.jpg", "crop": [30, 24, 2140, 876], "pos": 1240, "allowFace": true,
+      "beats": [{ "t": 24.2 }, { "t": 25.45 }, { "t": 26.3 }, { "t": 26.58 }, { "t": 26.9 }, { "t": 27.24 }],
+      "at": { "t": 24.0 }, "until": { "t": 28.15 }
+    },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-soft.mp3", "align": "peak", "vol": -22, "at": { "t": 24.3 } },
+    { "fx": "sfx", "gen": "punch", "opts": { "seed": 1 }, "vol": -22, "at": { "t": 26.3 } },
+    { "fx": "sfx", "gen": "punch", "opts": { "seed": 2, "pitch": 1.1 }, "vol": -22, "at": { "t": 26.58 } },
+    { "fx": "sfx", "gen": "punch", "opts": { "seed": 3, "pitch": 0.95 }, "vol": -22, "at": { "t": 26.9 } },
+    { "fx": "sfx", "gen": "punch", "opts": { "seed": 4, "pitch": 0.85 }, "vol": -19, "at": { "t": 27.24 } },
+
+    {
+      "fx": "kcalalarm", "big": "~1000", "unit": "KCAL", "title": "NUTRITIVNA VREDNOST", "per": "na 100 g",
+      "rows": [["Energija", "453 kcal", false, true], ["Masti", "18 g"], ["zasićene", "8,4 g", true], ["Ugljeni hidrati", "58 g"], ["šećeri", "27 g", true], ["Vlakna", "8,7 g"], ["Proteini", "9,9 g"], ["So", "0,61 g"]],
+      "note": "*Celo pakovanje (210 g) ima ~1000 kcal", "note2": "453 kcal na 100 g × 2,1 = 951 kcal",
+      "beats": [{ "quote": "CELO PAKOVANJE" }, { "quote": "HILJADU KALORIJA" }, { "quote": "HILJADU KALORIJA", "offset": 0.55 }],
+      "at": { "t": 34.45 }, "until": { "t": 38.35 }
+    },
+    { "fx": "sfx", "gen": "alarm", "opts": { "dur": 3.6 }, "vol": -29, "at": { "t": 34.5 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-quick.mp3", "align": "peak", "vol": -20, "at": { "quote": "CELO PAKOVANJE", "offset": 0.15 } },
+    { "fx": "sfx", "gen": "impact", "vol": -16, "align": "peak", "at": { "quote": "HILJADU KALORIJA", "offset": 0.05 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 0.8 }, "vol": -22, "at": { "quote": "HILJADU KALORIJA", "offset": 0.4 } },
+
+    {
+      "fx": "foodcard", "num": 2, "name": "Urme", "src": "assets/slike/urme.jpg", "crop": [330, 520, 846, 1504],
+      "beats": [{ "quote": "BROJ 2", "offset": 0.36 }, { "quote": "SU URME", "offset": 0.38 }],
+      "at": { "quote": "NA MESTO BROJ 2", "offset": 0.45 }, "until": { "quote": "SU URME", "edge": "end", "offset": 0.25 }
+    },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-quick.mp3", "align": "peak", "vol": -14, "at": { "quote": "NA MESTO BROJ 2", "offset": 0.48 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-thud.mp3", "align": "peak", "vol": -4, "at": { "quote": "BROJ 2", "offset": 0.4 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-pop-ui.mp3", "align": "peak", "vol": -12, "at": { "quote": "SU URME", "offset": 0.42 } },
+
+    { "fx": "shake", "amp": 14, "at": { "t": 60.4 }, "dur": 1.5, "beats": [{ "t": 0.08 }, { "t": 0.26 }, { "t": 0.54 }, { "t": 0.82 }, { "t": 1.1 }] },
+    { "fx": "sfx", "gen": "chomp", "opts": { "seed": 1, "pitch": 1.0 }, "vol": -19, "at": { "t": 60.48 } },
+    { "fx": "sfx", "gen": "chomp", "opts": { "seed": 2, "pitch": 1.08 }, "vol": -19, "at": { "t": 60.66 } },
+    { "fx": "sfx", "gen": "chomp", "opts": { "seed": 3, "pitch": 0.95 }, "vol": -19, "at": { "t": 60.94 } },
+    { "fx": "sfx", "gen": "chomp", "opts": { "seed": 4, "pitch": 1.05 }, "vol": -19, "at": { "t": 61.22 } },
+    { "fx": "sfx", "gen": "chomp", "opts": { "seed": 5, "pitch": 0.9 }, "vol": -18, "at": { "t": 61.5 } },
+
+    {
+      "fx": "foodcard", "num": 3, "name": "Kikiriki puter", "src": "assets/slike/kikiriki-puter.jpg", "focus": [0.5, 0.5],
+      "beats": [{ "quote": "BROJ 3", "offset": 0.42 }, { "quote": "JE KIKIRIKI PUTER", "offset": 0.22 }],
+      "at": { "quote": "MESTO BROJ 3", "offset": 0.38 }, "until": { "t": 72.35 }
+    },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-quick.mp3", "align": "peak", "vol": -14, "at": { "quote": "MESTO BROJ 3", "offset": 0.41 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-thud.mp3", "align": "peak", "vol": -4, "at": { "quote": "BROJ 3", "offset": 0.46 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-pop-ui.mp3", "align": "peak", "vol": -12, "at": { "quote": "JE KIKIRIKI PUTER", "offset": 0.26 } },
+
+    {
+      "fx": "foodcard", "num": 4, "name": "Musli", "src": "assets/slike/musli.jpg", "focus": [0.42, 0.5],
+      "beats": [{ "quote": "BROJ 4", "offset": 0.28 }, { "quote": "JE MUSLI", "offset": 0.26 }],
+      "at": { "quote": "MESTO BROJ 4", "offset": 0.24 }, "until": { "quote": "JE MUSLI", "edge": "end", "offset": 0.1 }
+    },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-quick.mp3", "align": "peak", "vol": -14, "at": { "quote": "MESTO BROJ 4", "offset": 0.27 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-thud.mp3", "align": "peak", "vol": -4, "at": { "quote": "BROJ 4", "offset": 0.32 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-pop-ui.mp3", "align": "peak", "vol": -12, "at": { "quote": "JE MUSLI", "offset": 0.3 } },
+
+    { "fx": "crowncensor", "at": { "t": 97.17 }, "dur": 0.82 },
+    { "fx": "sfx", "gen": "beep", "opts": { "dur": 0.68 }, "vol": -17, "mute": true, "at": { "t": 97.24 } },
+
+    { "fx": "broll", "src": "assets/broll/ovsene.mp4", "ss": 0.3, "focus": [0.55, 0.5], "fadeIn": 0.12, "fadeOut": 0, "at": { "t": 115.2 }, "until": { "t": 116.56 } },
+    { "fx": "broll", "src": "assets/broll/protein.mp4", "ss": 3, "focus": [0.5, 0.5], "fadeIn": 0, "fadeOut": 0, "at": { "t": 116.56 }, "until": { "t": 117.94 } },
+    { "fx": "broll", "src": "assets/broll/voce.mp4", "ss": 0, "focus": [0.5, 0.5], "fadeIn": 0, "fadeOut": 0, "at": { "t": 117.94 }, "until": { "t": 118.78 } },
+    { "fx": "broll", "src": "assets/broll/dodaci.mp4", "ss": 11, "focus": [0.5, 0.5], "fadeIn": 0, "fadeOut": 0.15, "at": { "t": 118.78 }, "until": { "t": 119.62 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-quick.mp3", "align": "peak", "vol": -22, "at": { "t": 115.22 } },
+
+    {
+      "fx": "foodcard", "num": 5, "name": "Ceđeni sokovi", "src": "assets/slike/cedjeni-sok.jpg", "focus": [0.5, 0.5],
+      "beats": [{ "quote": "BROJ 5", "offset": 0.32 }, { "quote": "CEĐENI SOKOVI" }],
+      "fadeIn": 0, "at": { "t": 123.067 }, "until": { "quote": "CEĐENI SOKOVI", "edge": "end", "offset": 0.12 }
+    },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-quick.mp3", "align": "peak", "vol": -14, "at": { "t": 123.08 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-thud.mp3", "align": "peak", "vol": -4, "at": { "quote": "BROJ 5", "offset": 0.36 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-pop-ui.mp3", "align": "peak", "vol": -12, "at": { "quote": "CEĐENI SOKOVI", "offset": 0.05 } },
+
+    {
+      "fx": "juice", "n": 4, "m": 4,
+      "beats": [{ "quote": "ČETIRI POMARANĐE" }, { "quote": "SRUČIŠ ZA JEDNU ČAŠU" }, { "quote": "UZMEŠ ČETIRI", "offset": 0.38 }],
+      "at": { "quote": "ČETIRI POMARANĐE", "offset": -0.25 }, "until": { "t": 140.55 }
+    },
+    { "fx": "sfx", "gen": "pop", "vol": -18, "at": { "quote": "ČETIRI POMARANĐE", "offset": 0.0 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 1.12 }, "vol": -18, "at": { "quote": "ČETIRI POMARANĐE", "offset": 0.1 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 1.25 }, "vol": -18, "at": { "quote": "ČETIRI POMARANĐE", "offset": 0.2 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 1.4 }, "vol": -18, "at": { "quote": "ČETIRI POMARANĐE", "offset": 0.3 } },
+    { "fx": "sfx", "src": "assets/zvuk/sfx-whoosh-soft.mp3", "align": "peak", "vol": -16, "at": { "quote": "SRUČIŠ ZA JEDNU ČAŠU", "offset": 0.3 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 0.9 }, "vol": -17, "at": { "quote": "UZMEŠ ČETIRI", "offset": 0.42 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 1.0 }, "vol": -17, "at": { "quote": "UZMEŠ ČETIRI", "offset": 0.54 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 1.1 }, "vol": -17, "at": { "quote": "UZMEŠ ČETIRI", "offset": 0.66 } },
+    { "fx": "sfx", "gen": "pop", "opts": { "pitch": 1.2 }, "vol": -17, "at": { "quote": "UZMEŠ ČETIRI", "offset": 0.78 } }
+  ]
+}

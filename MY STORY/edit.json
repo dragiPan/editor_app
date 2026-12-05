@@ -1,0 +1,798 @@
+{
+  "clip": "MY STORY",
+  "input": "MY STORY EXPORT DA VINCI_captioned.mov",
+  "clean": "MY STORY EXPORT DA VINCI.mov",
+  "captions": "MY STORY EXPORT DA VINCI.dpxproj",
+  "effects": [
+    {
+      "fx": "music",
+      "src": "assets/zvuk/muzika-horizon.mp3",
+      "vol": -11,
+      "duck": 0.8
+    },
+    {
+      "fx": "image",
+      "src": "assets/Before.jpg",
+      "label": "Pre",
+      "x": 285,
+      "y": 395,
+      "w": 320,
+      "tilt": -4,
+      "from": "up",
+      "at": {
+        "t": 0.62
+      },
+      "until": {
+        "t": 2.85
+      },
+      "allowFace": true
+    },
+    {
+      "fx": "image",
+      "src": "assets/After.jpg",
+      "label": "Posle",
+      "x": 795,
+      "y": 395,
+      "w": 320,
+      "tilt": 4,
+      "from": "up",
+      "delay": 0.18,
+      "at": {
+        "t": 0.62
+      },
+      "until": {
+        "t": 2.85
+      },
+      "allowFace": true
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/camera-shutter.mp3",
+      "align": "peak",
+      "vol": -13,
+      "at": {
+        "t": 0.72
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/camera-shutter.mp3",
+      "align": "peak",
+      "vol": -15,
+      "at": {
+        "t": 0.92
+      }
+    },
+    {
+      "fx": "title",
+      "text": "Ne motivacija, nego rutina",
+      "crown": "hang",
+      "at": {
+        "t": 2.8
+      },
+      "until": {
+        "quote": "zovem routine king",
+        "edge": "end",
+        "offset": 0.3
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/whoosh-air.mp3",
+      "align": "peak",
+      "vol": -17,
+      "at": {
+        "t": 2.85
+      }
+    },
+    {
+      "fx": "keyword",
+      "text": "Sve ili ništa",
+      "at": {
+        "quote": "na sve ili ništa",
+        "n": 1
+      },
+      "until": {
+        "quote": "dobiješ ništa",
+        "edge": "end",
+        "offset": 0.3
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "pop",
+      "vol": -16,
+      "at": {
+        "quote": "na sve ili ništa",
+        "n": 1
+      }
+    },
+    {
+      "fx": "iconrow",
+      "title": "Zdrave navike",
+      "items": [
+        {
+          "icon": "dumbbell",
+          "label": "Trening"
+        },
+        {
+          "icon": "utensils",
+          "label": "Ishrana"
+        },
+        {
+          "icon": "moon",
+          "label": "San"
+        },
+        {
+          "icon": "calendar-check",
+          "label": "Rutina"
+        }
+      ],
+      "at": {
+        "quote": "krenuo sam kao",
+        "offset": 0.1
+      },
+      "until": {
+        "quote": "gde sam i pio",
+        "offset": -0.25
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "tick",
+      "vol": -16,
+      "at": {
+        "quote": "nije izgradio nikakve zdrave navike",
+        "offset": 0
+      }
+    },
+    {
+      "fx": "stack",
+      "items": [
+        {
+          "src": "assets/slika-gde-sam-pio.jpg",
+          "at": {
+            "quote": "gde sam i pio",
+            "offset": -0.05
+          }
+        },
+        {
+          "src": "assets/jeo-sve-primarna-slika-kako-halapljivo-gutam-pohovanu-palacinku.jpg",
+          "at": {
+            "quote": "jeo svašta"
+          }
+        },
+        {
+          "src": "assets/jeo-sve-ružna-slika-mene-zapuštenog.jpg",
+          "at": {
+            "quote": "nisam trenirao"
+          }
+        }
+      ],
+      "at": {
+        "quote": "gde sam i pio",
+        "offset": -0.1
+      },
+      "until": {
+        "quote": "veoma nerazvijen",
+        "edge": "end",
+        "offset": 0.35
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/paper-flip.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "gde sam i pio",
+        "offset": 0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/paper-flip.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "jeo svašta",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/paper-flip.mp3",
+      "align": "peak",
+      "vol": -11,
+      "at": {
+        "quote": "nisam trenirao",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "meter",
+      "label": "Energija",
+      "icon": "battery-low",
+      "from": 100,
+      "steps": [
+        {
+          "at": {
+            "quote": "nisam jeo ništa"
+          },
+          "value": 70
+        },
+        {
+          "at": {
+            "quote": "šest puta nedeljno"
+          },
+          "value": 35
+        },
+        {
+          "at": {
+            "quote": "nisam ošte imao energije"
+          },
+          "value": 6
+        }
+      ],
+      "at": {
+        "quote": "nisam jeo ništa",
+        "offset": -0.4
+      },
+      "until": {
+        "quote": "žgoljav mršav",
+        "offset": -0.15
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "whoosh",
+      "opts": {
+        "dur": 0.9,
+        "dir": "down"
+      },
+      "vol": -17,
+      "at": {
+        "quote": "nisam ošte imao energije"
+      }
+    },
+    {
+      "fx": "card",
+      "src": "assets/u_toku_putanje_ekstrem_zgoljav_74kg.jpg",
+      "crop": "4:5",
+      "allowFace": true,
+      "maxW": 700,
+      "maxH": 920,
+      "tilt": 2,
+      "caption": "74 kg, žgoljav i bez energije",
+      "at": {
+        "quote": "žgoljav mršav"
+      },
+      "dur": 2.6
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/whoosh-swipe.mp3",
+      "align": "peak",
+      "vol": -15,
+      "at": {
+        "quote": "žgoljav mršav",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "keyword",
+      "text": "Drugačiji pristup",
+      "at": {
+        "quote": "neki drugačiji pristup"
+      },
+      "until": {
+        "quote": "zove atomske navike",
+        "offset": -0.15
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "pop",
+      "vol": -16,
+      "at": {
+        "quote": "neki drugačiji pristup"
+      }
+    },
+    {
+      "fx": "card",
+      "src": "assets/knjige/atomic-habits.jpg",
+      "caption": "Atomske navike, James Clear",
+      "allowFace": true,
+      "tilt": -1.5,
+      "at": {
+        "quote": "zove atomske navike"
+      },
+      "until": {
+        "quote": "james cleara",
+        "edge": "end",
+        "offset": 1.2
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/paper-flip.mp3",
+      "align": "peak",
+      "vol": -12,
+      "at": {
+        "quote": "zove atomske navike",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "icon",
+      "icon": "bike",
+      "text": "Britanski biciklistički tim",
+      "at": {
+        "quote": "britanski biciklistički tim",
+        "offset": -0.2,
+        "n": 1
+      },
+      "until": {
+        "quote": "njihovog trenera",
+        "edge": "end",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/whoosh-swipe.mp3",
+      "align": "peak",
+      "vol": -15,
+      "at": {
+        "quote": "britanski biciklistički tim",
+        "n": 1
+      }
+    },
+    {
+      "fx": "icon",
+      "icon": "lightbulb",
+      "text": "Jedna metoda",
+      "at": {
+        "quote": "veoma specifičnu metodologiju",
+        "offset": -0.2
+      },
+      "until": {
+        "quote": "nema velike promene",
+        "edge": "end",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "pop",
+      "vol": -16,
+      "at": {
+        "quote": "veoma specifičnu metodologiju"
+      }
+    },
+    {
+      "fx": "chart",
+      "title": "Rezultat kroz vreme",
+      "at": {
+        "quote": "svaki detalj bude",
+        "offset": -0.4
+      },
+      "until": {
+        "quote": "put rezultat",
+        "edge": "start",
+        "offset": 0.3
+      },
+      "pos": "auto",
+      "mode": "compare"
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/whoosh-air.mp3",
+      "align": "peak",
+      "vol": -16,
+      "at": {
+        "quote": "svaki detalj bude",
+        "offset": -0.3
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "ding",
+      "vol": -18,
+      "at": {
+        "quote": "svaki detalj bude",
+        "offset": 2.4
+      }
+    },
+    {
+      "fx": "keyword",
+      "text": "Rezultat?",
+      "at": {
+        "quote": "put rezultat",
+        "offset": 0.15
+      },
+      "until": {
+        "quote": "osvojio 60% medalja",
+        "offset": -0.45
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "pop",
+      "vol": -16,
+      "at": {
+        "quote": "put rezultat",
+        "offset": 0.15
+      }
+    },
+    {
+      "fx": "number",
+      "from": 0,
+      "to": 60,
+      "unit": "%",
+      "label": "Olimpijada 2008",
+      "at": {
+        "quote": "osvojio 60% medalja",
+        "offset": -0.3
+      },
+      "pos": "auto",
+      "until": {
+        "quote": "2012 godine je britanac",
+        "offset": 0.3
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "riser",
+      "opts": {
+        "dur": 1.3
+      },
+      "vol": -22,
+      "at": {
+        "quote": "osvojio 60% medalja",
+        "offset": -0.2
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "ding",
+      "vol": -19,
+      "at": {
+        "quote": "osvojio 60% medalja",
+        "offset": 1.15
+      }
+    },
+    {
+      "fx": "icon",
+      "icon": "trophy",
+      "text": "Tour de France",
+      "sub": "2012, prvi put za Britaniju",
+      "crown": true,
+      "at": {
+        "quote": "2012 godine je britanac",
+        "offset": 0.3
+      },
+      "until": {
+        "quote": "zašto ovo ne bih",
+        "offset": 0.1
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "shimmer",
+      "opts": {
+        "dur": 1.2
+      },
+      "vol": -19,
+      "at": {
+        "quote": "2012 godine je britanac",
+        "offset": 0.4
+      }
+    },
+    {
+      "fx": "icon",
+      "icon": "footprints",
+      "text": "Sledeći korak",
+      "sub": "tek kad sam spreman",
+      "at": {
+        "quote": "ako nisam spreman",
+        "offset": -0.2
+      },
+      "until": {
+        "quote": "nikada se ne vraćam",
+        "offset": -0.25
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "pop",
+      "vol": -16,
+      "at": {
+        "quote": "ako nisam spreman"
+      }
+    },
+    {
+      "fx": "title",
+      "label": "Jedno pravilo",
+      "text": "Nikad korak nazad",
+      "crown": false,
+      "at": {
+        "quote": "nikada se ne vraćam nazad"
+      },
+      "dur": 3
+    },
+    {
+      "fx": "sfx",
+      "gen": "impact",
+      "opts": {
+        "dur": 0.7
+      },
+      "vol": -18,
+      "at": {
+        "quote": "nikada se ne vraćam nazad",
+        "offset": 0.15
+      }
+    },
+    {
+      "fx": "list",
+      "title": "Merim sve",
+      "items": [
+        {
+          "text": "Kalorije",
+          "at": {
+            "quote": "sve kalorije",
+            "edge": "end"
+          }
+        },
+        {
+          "text": "Trening",
+          "at": {
+            "quote": "kalorije trening",
+            "edge": "end"
+          }
+        },
+        {
+          "text": "Slike napretka",
+          "at": {
+            "quote": "slike napretka"
+          }
+        },
+        {
+          "text": "Makrosi",
+          "at": {
+            "quote": "napretka makrose",
+            "edge": "end"
+          }
+        }
+      ],
+      "at": {
+        "quote": "da merim sve",
+        "offset": -0.2
+      },
+      "until": {
+        "quote": "pokazali koji mi je",
+        "edge": "end"
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -17,
+      "at": {
+        "quote": "sve kalorije",
+        "edge": "end"
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -17,
+      "at": {
+        "quote": "kalorije trening",
+        "edge": "end"
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -17,
+      "at": {
+        "quote": "slike napretka"
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -17,
+      "at": {
+        "quote": "napretka makrose",
+        "edge": "end"
+      }
+    },
+    {
+      "fx": "steps",
+      "title": "Mali koraci",
+      "items": [
+        {
+          "text": "+1%"
+        },
+        {
+          "text": "+1%"
+        },
+        {
+          "text": "+1%"
+        },
+        {
+          "text": "+1%"
+        },
+        {
+          "text": "+1%"
+        },
+        {
+          "text": "+1%"
+        }
+      ],
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": -1.9
+      },
+      "until": {
+        "quote": "tako je nastao routine king",
+        "offset": -0.15
+      },
+      "interval": 0.55,
+      "first": 0.3,
+      "grow": 0.3
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -15,
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": -1.6
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -15,
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": -1.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -15,
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": -0.5
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -15,
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": 0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -15,
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": 0.6
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "click",
+      "vol": -15,
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": 1.15
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "ding",
+      "vol": -16,
+      "at": {
+        "quote": "bolji nego prošli put",
+        "n": 2,
+        "offset": 1.73
+      }
+    },
+    {
+      "fx": "photo",
+      "src": "assets/i-tako-je-nastao-routine-king.jpg",
+      "zoom": 1.05,
+      "at": {
+        "quote": "tako je nastao routine king",
+        "offset": -0.1
+      },
+      "until": {
+        "quote": "savršenog plana ishrane",
+        "edge": "end",
+        "offset": 0.2
+      }
+    },
+    {
+      "fx": "title",
+      "text": "Tako je nastao Routine King",
+      "crown": "hang",
+      "at": {
+        "quote": "tako je nastao routine king",
+        "offset": 0.15
+      },
+      "until": {
+        "quote": "savršenog plana ishrane",
+        "edge": "end",
+        "offset": 0.05
+      }
+    },
+    {
+      "fx": "sfx",
+      "gen": "shimmer",
+      "vol": -15,
+      "at": {
+        "quote": "tako je nastao routine king"
+      }
+    },
+    {
+      "fx": "keyword",
+      "text": "Rutine koje ostaju zauvek",
+      "at": {
+        "quote": "rutine koje ostaju zauvek"
+      },
+      "dur": 2.6
+    },
+    {
+      "fx": "sfx",
+      "gen": "pop",
+      "vol": -16,
+      "at": {
+        "quote": "rutine koje ostaju zauvek"
+      }
+    },
+    {
+      "fx": "title",
+      "label": "Tvoj prvi korak",
+      "text": "Napiši „Rutina“ u DM",
+      "crown": "hang",
+      "bg": "full",
+      "pos": 1270,
+      "allowFace": true,
+      "at": {
+        "quote": "napiši mi rutina",
+        "offset": -0.2
+      },
+      "until": {
+        "t": 95.168
+      },
+      "labelY": 420
+    },
+    {
+      "fx": "sfx",
+      "src": "assets/zvuk/whoosh-air.mp3",
+      "align": "peak",
+      "vol": -14,
+      "at": {
+        "quote": "napiši mi rutina",
+        "offset": -0.05
+      }
+    }
+  ]
+}

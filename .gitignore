@@ -1,0 +1,28 @@
+# zavisnosti (vraca ih `npm install`)
+node_modules/
+
+# video i izlazi (veliki, prave se ponovo)
+*.mp4
+*.mov
+*.mxf
+*.wav
+izlaz/
+.kes/
+
+# klipovi: samo edit.json / uputstva.md idu u repo, ne ulazi ni licne slike
+projekti/*/ulaz.*
+projekti/*/assets/
+MY OFFER/assets/
+MY STORY/assets/
+TOP 5 NAVODNO ZDRAVIH HRANA/assets/
+*.dpxproj
+!projekti/_test/titlovi.dpxproj
+
+# skinuti b-roll (izvori u assets/izvori.json)
+assets/broll/
+
+# sistem
+Thumbs.db
+desktop.ini
+.DS_Store
+__pycache__/
