@@ -99,6 +99,10 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 
 ## Dnevnik
 
+### 05. 12. 2026.
+
+- **Projekat na GitHub-u** (`github.com/dragiPan/editor_app`, grana `main`), da može da se prenese na drugi računar. `.gitignore` izbacuje videe, `izlaz/`, keš, `node_modules`, `assets/broll/`, generisane zvukove, slike i `.dpxproj` klipova; `README.md` ima instalaciju (Node, ffmpeg, `npm install`, Python za `cutout.py`).
+
 ### 02. 12. 2026.
 
 - **Ispravka: slojevi su kasnili jedan frejm** (i u ranijim renderima, posle uvodnog zuma/drmanja). Posle `concat` osnova je imala vremensku bazu u µs, a `setpts=N/30/TB` odseca decimale, pa je frejm bio „ranije“ od prvog frejma sloja i overlay ga je preskakao. Sada `settb=1/30,setpts=N` posle svakog `concat` i početak slojeva kao tačan razlomak `sf/30/TB` (`lib/graph.mjs`). Zbog toga se kod TOP 5 video zalutali frejm pre kartice #5.
