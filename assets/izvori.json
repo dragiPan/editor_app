@@ -643,5 +643,368 @@
     "provider": "pexels",
     "date": "2026-12-02",
     "author": ""
+  },
+  {
+    "file": "assets/zvuk/muzika-dubstep-drop.mp3",
+    "title": "Dubstep drop.wav",
+    "author": "FrankyBoomer",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/FrankyBoomer/sounds/249712",
+    "url": "https://cdn.freesound.org/previews/249/249712_3794947-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "assets/zvuk/muzika-trap-loop-190.mp3",
+    "title": "trap loop",
+    "author": "TomGoulooze",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/TomGoulooze/sounds/235430",
+    "url": "https://cdn.freesound.org/previews/235/235430_3966588-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "assets/zvuk/muzika-cool-trap-drums.mp3",
+    "title": "Cool Trap Beat Drums.wav",
+    "author": "ilip33",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/ilip33/sounds/593243",
+    "url": "https://cdn.freesound.org/previews/593/593243_8407837-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "assets/zvuk/muzika-sinkhole-riff.mp3",
+    "title": "Sinkhole Sample.wav",
+    "author": "godspine",
+    "license": "CC0 1.0",
+    "source": "https://freesound.org/people/godspine/sounds/215048",
+    "url": "https://cdn.freesound.org/previews/215/215048_2866962-hq.mp3",
+    "provider": "freesound",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "assets/zvuk/muzika-harry-spotter-gym-phonk.mp3",
+    "title": "Harry Spotter (Gym Phonk)",
+    "license": "CC BY 3.0 (navesti autora u opisu objave)",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexi_Action_-_Harry_Spotter_(Gym_Phonk;_midtempo_bass_music_popularized_by_fitness_Internet_meme).ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Alexi_Action_-_Harry_Spotter_%28Gym_Phonk%3B_midtempo_bass_music_popularized_by_fitness_Internet_meme%29.ogg",
+    "provider": "Wikimedia Commons",
+    "date": "2026-12-07",
+    "creator": "Alexi Action",
+    "note": "original .ogg pretvoren u mp3; drop na 15,56 s, ~121 BPM"
+  },
+  {
+    "file": "assets/slike/umreces-brza-hrana.jpg",
+    "title": "Mushroom Swiss Burger 1",
+    "author": "mosespreciado",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/49326400@N00/6870380837",
+    "url": "https://live.staticflickr.com/7201/6870380837_0db3449cac_b.jpg",
+    "provider": "flickr",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "assets/slike/umreces-alkohol.jpg",
+    "title": "If the ocean was whisky",
+    "author": "m_shipp22",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/89185819@N00/15013150162",
+    "url": "https://live.staticflickr.com/3873/15013150162_f41b3d38f1_b.jpg",
+    "provider": "flickr",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "assets/slike/umreces-cigare.webp",
+    "title": "Cigarettes ashtray",
+    "author": "",
+    "license": "CC0 1.0",
+    "source": "https://www.rawpixel.com/image/6039220/photo-image-public-domain-smoke-free",
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJjaWdhcmV0dGVzX2FkZGljdGlvbl9nYXJiYWdlXzEyMjExMDItaW1hZ2Uta3liZHozbHguanBn.jpg",
+    "provider": "rawpixel",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "assets/slike/umreces-merenje-hrane.jpg",
+    "title": "Weighing flour",
+    "author": "Dvortygirl",
+    "license": "BY-SA 2.0",
+    "source": "https://www.flickr.com/photos/21093323@N02/6907309389",
+    "url": "https://live.staticflickr.com/7046/6907309389_f2039cc674_b.jpg",
+    "provider": "flickr",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "assets/slike/umreces-teretana.webp",
+    "title": "Free gym dumbbell rack photo",
+    "author": "",
+    "license": "CC0 1.0",
+    "source": "https://www.rawpixel.com/image/5903386/photo-image-public-domain-free-workout",
+    "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg5NTc2OTAtaW1hZ2Uta3d2dW9mMmUuanBn.jpg",
+    "provider": "rawpixel",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "assets/slike/umreces-zero-sok.jpg",
+    "title": "Coca Cola Zero, Coke Zero, March Madness",
+    "author": "JeepersMedia",
+    "license": "BY 2.0",
+    "source": "https://www.flickr.com/photos/39160147@N03/12873628664",
+    "url": "https://live.staticflickr.com/3790/12873628664_33b407df83_b.jpg",
+    "provider": "flickr",
+    "date": "2026-12-08"
+  },
+  {
+    "date": "2026-12-14",
+    "file": "assets/broll/pingvin.mp4",
+    "title": "An African penguin walking on the shore",
+    "author": "Taryn Elliott (Pexels)",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/video/an-african-penguin-walking-on-the-shore-9140345/",
+    "url": "https://videos.pexels.com/video-files/9140345/9140345-hd_1080_1920_25fps.mp4",
+    "provider": "pexels"
+  },
+  {
+    "date": "2026-12-14",
+    "file": "assets/broll/pingvin2.mp4",
+    "title": "A penguin walking on the shore",
+    "author": "Taryn Elliott (Pexels)",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/video/a-penguin-walking-on-the-shore-9140347/",
+    "url": "https://videos.pexels.com/video-files/9140347/9140347-uhd_2560_1440_25fps.mp4",
+    "provider": "pexels",
+    "note": "rezerva, nije korišćen"
+  },
+  {
+    "date": "2026-12-14",
+    "file": "assets/broll/chaplin-tramp.mp4",
+    "title": "The Tramp (1915), završni odlazak niz put",
+    "author": "Charlie Chaplin / Essanay",
+    "license": "javno vlasništvo (PD-1923, objavljeno pre 1931)",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Tramp_(1915).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/The_Tramp_%281915%29.webm",
+    "provider": "wikimedia",
+    "note": "isečak 26:21–26:37, bez zvuka"
+  },
+  {
+    "file": "assets/slike/upala-ramena.jpg",
+    "title": "close up photo of a topless man s shoulder",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/close-up-photo-of-a-topless-man-s-shoulder-8874441/",
+    "url": "https://images.pexels.com/photos/8874441/pexels-photo-8874441.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-14",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/upala-listovi.jpg",
+    "title": "calves of woman at gym",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/calves-of-woman-at-gym-13965339/",
+    "url": "https://images.pexels.com/photos/13965339/pexels-photo-13965339.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-14",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/upala-ledja.jpg",
+    "title": "back flex",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/back-flex-27894872/",
+    "url": "https://images.pexels.com/photos/27894872/pexels-photo-27894872.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-14",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/upala-kvadriceps.jpg",
+    "title": "man exercising his legs at the gym",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/man-exercising-his-legs-at-the-gym-19722966/",
+    "url": "https://images.pexels.com/photos/19722966/pexels-photo-19722966.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-14",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/upala-trbusnjaci.jpg",
+    "title": "flexing abs",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/flexing-abs-27875415/",
+    "url": "https://images.pexels.com/photos/27875415/pexels-photo-27875415.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-14",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/bmi-tanjir-hrane.jpg",
+    "title": "Plate Of Cooked Food",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/plate-of-cooked-food-2116092/",
+    "url": "https://images.pexels.com/photos/2116092/pexels-photo-2116092.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-15",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/bmi-casa-vode.jpg",
+    "title": "Minimalist Glass of Water on Wooden Table",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/minimalist-glass-of-water-on-wooden-table-35592218/",
+    "url": "https://images.pexels.com/photos/35592218/pexels-photo-35592218.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-15",
+    "author": "Eva Zwaan"
+  },
+  {
+    "file": "assets/slike/bmi-misicna-masa.jpg",
+    "title": "Man Flexing his Muscles",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/man-flexing-his-muscles-5327538/",
+    "url": "https://images.pexels.com/photos/5327538/pexels-photo-5327538.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-15",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/bmi-stomak-salo.jpg",
+    "title": "Man Pinching His Belly",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/man-pinching-his-belly-5714261/",
+    "url": "https://images.pexels.com/photos/5714261/pexels-photo-5714261.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-15",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/bmi-ogledalo-biceps.jpg",
+    "title": "Strong sportsman showing biceps and reflecting in gym mirror",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/strong-ethnic-sportsman-showing-biceps-and-reflecting-in-gym-mirror-6456023/",
+    "url": "https://images.pexels.com/photos/6456023/pexels-photo-6456023.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-15",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/bmi-kategorije.png",
+    "title": "BMI kategorije (WHO granice), srpski",
+    "license": "sopstveno (napravio Claude u brend bojama, bez tuđeg materijala)",
+    "source": "generisano (lib/render.mjs)",
+    "url": "",
+    "provider": "generisano",
+    "date": "2026-12-15",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/bmi-kalkulator.png",
+    "title": "BMI kalkulator: 174 cm, 65 kg = 21,5 (normalna težina)",
+    "license": "sopstveno (napravio Claude u brend bojama, bez tuđeg materijala)",
+    "source": "generisano (lib/render.mjs)",
+    "url": "",
+    "provider": "generisano",
+    "date": "2026-12-15",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-vatromet.jpg",
+    "title": "New Year Fireworks at Night",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/new-year-fireworks-at-night-20093607/",
+    "url": "https://images.pexels.com/photos/20093607/pexels-photo-20093607.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-bozic.jpg",
+    "title": "A Family Having Christmas Dinner Together",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/a-family-having-christmas-dinner-together-6517964/",
+    "url": "https://images.pexels.com/photos/6517964/pexels-photo-6517964.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-trbusnjaci.jpg",
+    "title": "Shirtless Man With Muscular Body",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/shirtless-man-with-muscular-body-8875042/",
+    "url": "https://images.pexels.com/photos/8875042/pexels-photo-8875042.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-haljina.jpg",
+    "title": "Woman in Red Crew-neck Cold-shoulders Bodycon Midi Dress",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/woman-in-red-crew-neck-cold-shoulders-bodycon-midi-dress-1144836/",
+    "url": "https://images.pexels.com/photos/1144836/pexels-photo-1144836.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-odelo.jpg",
+    "title": "Groom Preparing for Wedding in Elegant Beige Suit",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/groom-preparing-for-wedding-in-elegant-beige-suit-38775435/",
+    "url": "https://images.pexels.com/photos/38775435/pexels-photo-38775435.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-ishrana.jpg",
+    "title": "Healthy Meal Prep Containers with Grilled Chicken",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/healthy-meal-prep-containers-with-grilled-chicken-30635703/",
+    "url": "https://images.pexels.com/photos/30635703/pexels-photo-30635703.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-trening.jpg",
+    "title": "A Man Working Out",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/a-man-working-out-20240046/",
+    "url": "https://images.pexels.com/photos/20240046/pexels-photo-20240046.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/slike/pitanja-stariji-trening.jpg",
+    "title": "Smiling Elderly Man Lifting Two Heavy Dumbbells",
+    "license": "Pexels License (besplatno, bez obavezne atribucije)",
+    "source": "https://www.pexels.com/photo/smiling-elderly-man-lifting-two-heavy-dumbbells-6922190/",
+    "url": "https://images.pexels.com/photos/6922190/pexels-photo-6922190.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    "provider": "pexels",
+    "date": "2026-12-17",
+    "author": ""
+  },
+  {
+    "file": "assets/zvuk/muzika-sutekimeppou.mp3",
+    "title": "Kousaki Satoru: Sutekimeppou",
+    "license": "dao vlasnik (fajl iz korena projekta, preuzet sa mp3.pm); licenca nije proverena, verovatno autorsko delo",
+    "source": "vlasnik",
+    "url": "",
+    "provider": "vlasnik",
+    "date": "2026-12-17",
+    "author": "Kousaki Satoru"
+  },
+  {
+    "file": "assets/zvuk/pozadina.mp3",
+    "title": "Standardna pozadinska muzika: Kousaki Satoru, Sutekimeppou, utisana -21,6 dB (-32,7 LUFS)",
+    "license": "dao vlasnik (izvedeno iz assets/zvuk/muzika-sutekimeppou.mp3); licenca nije proverena",
+    "source": "vlasnik",
+    "url": "",
+    "provider": "vlasnik",
+    "date": "2026-12-17",
+    "author": "Kousaki Satoru"
   }
 ]

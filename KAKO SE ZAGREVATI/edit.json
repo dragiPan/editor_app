@@ -1,0 +1,265 @@
+{
+ "input": "Timeline 1.mov",
+ "audio": {
+  "src": "KAKO SE ZAGREVATI.wav",
+  "knocks": false,
+  "voice": true,
+  "bed": 8,
+  "lufs": -14
+ },
+ "effects": [
+  {
+   "fx": "note",
+   "at": {
+    "t": 0
+   },
+   "dur": 4.6,
+   "text": "Kako da se pripremiš za prvu radnu seriju\n+ bonus savet",
+   "size": 58,
+   "upper": true,
+   "oneLine": false,
+   "y": 420,
+   "blink": 3
+  },
+  {
+   "fx": "subs",
+   "at": {
+    "t": 0
+   },
+   "dur": 73.867,
+   "lines": [
+    [
+     0.0,
+     1.4,
+     "Ovako treba da se zagrejaš"
+    ],
+    [
+     1.4,
+     2.7,
+     "u teretani pred prvu"
+    ],
+    [
+     2.7,
+     3.9,
+     "vežbu na treningu,"
+    ],
+    [
+     3.9,
+     5.333,
+     "ovo radim samo za prvu vežbu"
+    ],
+    [
+     5.333,
+     6.933,
+     "jer si posle nje dovoljno zagrejan"
+    ],
+    [
+     6.933,
+     7.867,
+     "i za sve ostale"
+    ],
+    [
+     7.867,
+     10.367,
+     "možeš direktno na radne serije."
+    ],
+    [
+     10.633,
+     12.567,
+     "Demonstriraćemo na low row-u ovde,"
+    ],
+    [
+     12.567,
+     13.733,
+     "krećem sa laganom težinom,"
+    ],
+    [
+     13.733,
+     14.6,
+     "ovde 5 kg,"
+    ],
+    [
+     14.6,
+     17.433,
+     "i radim na vrhu svog opsega ponavljanja,"
+    ],
+    [
+     17.433,
+     19.633,
+     "pošto inače radim od 8 do 12,"
+    ],
+    [
+     19.633,
+     21.067,
+     "uradim 12 ponavljanja."
+    ],
+    [
+     21.067,
+     22.267,
+     "Ovde zagrejemo zglobove,"
+    ],
+    [
+     22.267,
+     24.033,
+     "proverimo da li smo sve dobro namestili"
+    ],
+    [
+     24.033,
+     26.367,
+     "i prođemo kroz celi pokret."
+    ],
+    [
+     26.367,
+     27.533,
+     "Odmah nakon toga stavljamo"
+    ],
+    [
+     27.533,
+     29.233,
+     "60% radne kilaže."
+    ],
+    [
+     29.233,
+     31.733,
+     "Ako radim sa 40 kg po strani,"
+    ],
+    [
+     31.733,
+     32.8,
+     "stavim 15 kg"
+    ],
+    [
+     32.8,
+     34.933,
+     "i uradim 5 ponavljanja."
+    ],
+    [
+     34.933,
+     36.467,
+     "Čisto da osetim tu težinu"
+    ],
+    [
+     36.467,
+     39.0,
+     "i uključim motorne jedinice."
+    ],
+    [
+     39.0,
+     40.467,
+     "Bitno je da zagrevanje"
+    ],
+    [
+     40.467,
+     41.467,
+     "nikako ne umori"
+    ],
+    [
+     41.467,
+     43.467,
+     "pred pravu radnu seriju."
+    ],
+    [
+     43.467,
+     45.033,
+     "Stavljamo radnu kilažu,"
+    ],
+    [
+     45.033,
+     46.333,
+     "gde sam ovde odradio"
+    ],
+    [
+     46.667,
+     48.233,
+     "8 ponavljanja."
+    ],
+    [
+     48.233,
+     50.033,
+     "Mali bonus koji ovde vidiš,"
+    ],
+    [
+     50.033,
+     51.067,
+     "podmetnem joga blokove"
+    ],
+    [
+     51.067,
+     52.767,
+     "da lakše namestim gurtne,"
+    ],
+    [
+     52.767,
+     53.933,
+     "a kad krenem pokret,"
+    ],
+    [
+     53.933,
+     56.233,
+     "oni sami padnu i radim normalno."
+    ],
+    [
+     56.233,
+     57.967,
+     "Još jedan bonus,"
+    ],
+    [
+     57.967,
+     60.3,
+     "kad te ovde izdaju ruke"
+    ],
+    [
+     60.3,
+     62.067,
+     "ili zadnja ramena,"
+    ],
+    [
+     62.067,
+     63.433,
+     "samo ovako uhvati"
+    ],
+    [
+     63.433,
+     65.6,
+     "i diži lopatice naizmenično"
+    ],
+    [
+     65.6,
+     67.067,
+     "na jednu pa drugu stranu,"
+    ],
+    [
+     67.067,
+     70.433,
+     "da što više izvučeš iz trapezijusa."
+    ],
+    [
+     70.767,
+     71.6,
+     "I to je to."
+    ],
+    [
+     71.6,
+     72.667,
+     "Rekao sam svoje."
+    ],
+    [
+     73.267,
+     73.867,
+     "Pozdrav."
+    ]
+   ]
+  },
+  {
+   "fx": "note",
+   "at": {
+    "t": 31.733
+   },
+   "dur": 3.2,
+   "text": "***25kg",
+   "x": 766,
+   "y": 486,
+   "size": 78
+  }
+ ]
+}

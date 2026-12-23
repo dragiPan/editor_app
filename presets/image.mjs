@@ -38,6 +38,7 @@ export default {
     crop: '"4:5" (podrazumevano) | "1:1" | "9:16" | [x,y,w,h]', tilt: 'nagib u stepenima, npr. -4 ili 3 (podrazumevano 0)',
     label: 'oznaka na slici, npr. „Pre“ (velikim slovima)', labelAt: 'bottom | top', from: 'up | down | left | right | scale (odakle ulazi)',
     delay: 's kasnjenja ulaza (za drugu sliku u paru)', dur: 's', allowFace: 'true = sme preko lica',
+    plain: 'true = domaci stil: samo slika, bez okvira, nagiba i animacije (pojavi se i nestane na rezu)',
   },
   defaults: { x: 540, y: 420, w: 300, crop: '4:5', tilt: 0, from: 'up', delay: 0, dur: 2.5, pos: 'fixed' },
   build(fx, ctx) {
@@ -54,6 +55,7 @@ export default {
       boxes: [{ label: 'slika', x: fx.x - w / 2 - ext, y: fx.y - h / 2 - ext, w: w + 2 * ext, h: h + 2 * ext }],
       texts: label ? [{ role: 'label', text: label }] : [],
       frame(t, dur) {
+        if (fx.plain) return `<image href="${ph.uri}" x="${r2(fx.x - w / 2)}" y="${r2(fx.y - h / 2)}" width="${w}" height="${h}" preserveAspectRatio="xMidYMid slice"/>`;
         const st = fxIn(t, dur, { delay: fx.delay, inDur: 0.55, from: fx.from === 'scale' ? 0.8 : 0.96, rise: 0, blur: 12, outDur: 0.3, outTo: 1.04 });
         if (st.a <= 0) return '';
         const k = st.k;
