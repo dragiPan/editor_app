@@ -24,6 +24,13 @@ function prepare(name) {
   return { p, cap };
 }
 
+// Radnu fasciklu klipa vlasnik brise posle objave (zauzima prostor): podesavanja zato zive i u arhiva/<klip>.json (u repou).
+function archiveEdit(p) {
+  if (p.name.startsWith('_') || !existsSync(p.editFile)) return;
+  copyFileSync(p.editFile, path.join(ensureDir(path.join(ROOT, 'arhiva')), `${p.name}.json`));
+  say(`podesavanja sacuvana: arhiva/${p.name}.json`);
+}
+
 const C = {
   async new() {
     const [name, video, caps, edl] = args;
@@ -101,6 +108,7 @@ const C = {
     writeFileSync(path.join(p.outDir, 'izvestaj.txt'), rep);
     say(`render: izlaz/${p.name}.mp4 (${((Date.now() - t) / 1000).toFixed(1)} s)`);
     say(ch.text);
+    archiveEdit(p);
     void cap;
   },
 
@@ -110,6 +118,7 @@ const C = {
     const master = path.join(p.cacheDir, 'master.mov');
     await renderGraph(p, tl, { mode: 'master', outFile: master });
     for (const r of await exportVariants(master, p.outDir, p.name)) say(`${r.pf}: ${path.basename(r.out)}, ${r.mb.toFixed(1)} MB, SSIM prema masteru ${r.ssim.toFixed(4)}`);
+    archiveEdit(p);
   },
 
   async check() {

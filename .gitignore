@@ -9,7 +9,10 @@ node_modules/
 izlaz/
 .kes/
 
-# klipovi: samo edit.json / uputstva.md idu u repo, ne ulazi ni licne slike
+# klipovi: radne fascikle se brisu posle objave; podesavanja idu u arhiva/<klip>.json, ne odavde
+/*/edit.json
+projekti/*/edit.json
+!projekti/_*/edit.json
 projekti/*/ulaz.*
 projekti/*/assets/
 MY OFFER/assets/

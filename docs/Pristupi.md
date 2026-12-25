@@ -33,7 +33,7 @@ Kako se rešavaju situacije koje se ponavljaju, da rad na drugom računaru bude 
 
 ## 3. Reakcija na klip (vlasnik gleda laptop)
 
-Primer: `DEBLJI SI NEGO STO MISLIS I IMAS MANJE MISICA NEGO STO MISLIS/edit.json`.
+Primer: `arhiva/DEBLJI SI NEGO STO MISLIS I IMAS MANJE MISICA NEGO STO MISLIS.json`.
 
 - **Klip:** `broll` sa `box`, bez okvira, dole levo skoro uz ivicu, preko laptopa. `zoom` ga čini krupnijim kad okvir ne može šire. Ne sme preko lica ni kad se vlasnik nagne: proveri celu deonicu, ne jedan kadar.
 - **Ivice:** Instagram i TikTok na visokim telefonima mogu da iseku bočne ivice, a opis pokriva dno. Bitan sadržaj klipa (čovek, tekst) drži dalje od ivica.
@@ -54,6 +54,8 @@ Primer: `DEBLJI SI NEGO STO MISLIS I IMAS MANJE MISICA NEGO STO MISLIS/edit.json
 ## 5. Objava
 
 `node rkv.mjs export <klip>` posle odobrenja, pa obe verzije na Drive: `CONTENT/<klip>/`.
+
+**Posle objave vlasnik briše radnu fasciklu klipa** (snimci zauzimaju prostor). Zato `render` i `export` sami upisuju podešavanja u `arhiva/<klip>.json`, a taj fajl ide na GitHub odmah posle odobrenja. Radna fascikla nije u repou. Povratak na stari klip: napravi fasciklu, vrati snimke sa Drive-a i kopiraj `arhiva/<klip>.json` u nju kao `edit.json`.
 
 ## 6. Šta drugom računaru treba, a nije u repou
 

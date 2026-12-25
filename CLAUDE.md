@@ -39,6 +39,7 @@ Novi efekat ili tranzicija ide kao preset u `presets/` (vidi postojeće), ne kao
 | `docs/Routine King Design.md` | **glavni brend fajl** v1.9 (boje, fontovi, kruna). Ima prednost nad svim | samo vlasnik |
 | `docs/Pristupi.md` | pristupi po situacijama: stalna pravila vlasnika, sirov snimak sa više pokušaja, reakcija na klip, šum, objava, prelazak na drugi računar | Claude, kad vlasnik potvrdi nov pristup |
 | `rkv.mjs` | CLI, sve komande | Claude |
+| `arhiva/` | `<klip>.json` = podešavanja (`edit.json`) svakog klipa, trajno u repou; upisuju ih `render` i `export`. Vlasnik briše radnu fasciklu klipa posle objave, pa fascikle iz tabele ispod možda više ne postoje | alat |
 | `presets/` | biblioteka efekata, jedan fajl po presetu (`index.mjs` ih učitava sam) | Claude |
 | `lib/brand.mjs`, `lib/render.mjs` | tokeni, kanonska kruna, SVG → PNG, merenje teksta | Claude, pažljivo |
 | `lib/motion.mjs` | pokret (ease, ulaz/izlaz, zamućenje u pokretu), tekst kao putanje, srpski brojevi | Claude |

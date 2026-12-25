@@ -65,6 +65,7 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 
 | Datum | Odluka |
 |---|---|
+| 25. 12. 2026. | Radna fascikla klipa se briše posle objave (prostor). Podešavanja se zato čuvaju van nje, u `arhiva/<klip>.json`, i na GitHub-u. |
 | 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ v3 odobren („odlični“); verzije za Instagram i TikTok na Drive. Pristupi se dokumentuju i idu na GitHub, da rad na drugom računaru bude isti. |
 | 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ v3: samo u uvodu vlasnik malo desnije od klipa (lice slobodnije), ostali kadrovi isti; pozadinski šum uvek regulisati, i u pauzama na samom kraju. |
 | 25. 12. 2026. | **Tagline je uvek „Rekao sam svoje.“** (nikad „sve“ u titlu), za sve klipove. Na njemu trenutan jači zum na lice. |
@@ -196,6 +197,7 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 
 ### 25. 12. 2026.
 
+- **`arhiva/`**: `render` i `export` sami čuvaju `edit.json` kao `arhiva/<klip>.json`; `edit.json` iz radnih fascikli više nije u repou. Vraćeno 5 starijih klipova (4 iz git istorije, NIJE TVOJ POSAO iz korpe). Fajlovi: `rkv.mjs`, `.gitignore`.
 - **`docs/Pristupi.md`**: pristupi po situacijama i šta drugom računaru treba, a nije u repou. Nove skripte `lib/whisper_reci.py` (prepis sa vremenima reči) i `lib/usaglasi.py` (početak klipa sa laptopa po zvuku). Repo je javan, zato pozadinska pesma nije u njemu.
 - **`audio.denoise`** (afftdn pre EQ-a, sa ispravkom kašnjenja od 25 ms), **`zoomin` `from`** (nastavak na prethodni zum bez skoka) i `track` koji van tačaka miruje kao konstanta. Pauze koje ostaju u klipu (npr. oko taglinea) idu u `quiet`, jer kompresija u njima diže šum. Fajlovi: `lib/voice.mjs`, `lib/graph.mjs`, `presets/zoomin.mjs`.
 - **`broll`: `zoom`** (uvećanje sadržaja unutar okvira, isečak po `focus`). Za mini klip koji treba da bude krupniji bez šireg okvira. Fajlovi: `lib/graph.mjs`, `presets/broll.mjs`.
