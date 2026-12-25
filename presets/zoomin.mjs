@@ -8,6 +8,7 @@ export default {
     zoom: 'krajnje uvecanje (podrazumevano 1,35)', ramp: 's uvecavanja (podrazumevano 0,3; 0 = odmah uvecano, kao rez na krupni kadar)',
     cx: 'tacka uvecanja po sirini, 0-1 (podrazumevano 0,5; uzmi centar lica iz analyze)', cy: 'tacka uvecanja po visini, 0-1 (podrazumevano 0,45)',
     track: 'pracenje tacke: [[t, cx, cy], ...] (t u s klipa, cx/cy 0-1); kadar ide za tackom (npr. ruka), glatko kroz tacke; cx/cy se tada ne koriste',
+    from: 'pocetno uvecanje (podrazumevano 1), kad se nastavlja na prethodni zum',
     rampOut: 's glatkog vracanja na ceo kadar na kraju efekta (podrazumevano 0 = ostaje uvecan, pa rez nazad)',
     dur: 's (ili until)',
   },

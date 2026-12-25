@@ -8,6 +8,7 @@ export default {
   params: {
     src: 'video (obavezno), npr. assets/broll/ovsene.mp4', ss: 's od kog mesta u b-rollu (podrazumevano 0)',
     focus: '[fx, fy] 0-1: deo videa koji ostaje u kadru (podrazumevano [0.5, 0.5])',
+    zoom: 'uvecanje sadrzaja unutar okvira, 1 = ispuni okvir (podrazumevano 1); isecanje po focus',
     fadeIn: 's pretapanja na ulazu (0 = rez; podrazumevano 0.12)', fadeOut: 's pretapanja na izlazu (podrazumevano 0.12)',
     keepCaptions: 'true = titlovi ostaju preko b-rolla (podrazumevano)', dur: 's',
   },

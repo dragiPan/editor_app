@@ -2,7 +2,7 @@
 
 Ovde Claude radi **doradu reelsa** za Routine King (Dragi Pantović Fitness): ozbiljnije efekte, tranzicije, naslove, krunu, materijale (omoti knjiga, slike) i zvučne efekte. Ulaz je gotov klip sa titlovima. Vlasnik piše na srpskom (latinica, ekavica); odgovaraj tako.
 
-**Na početku svake sesije pročitaj `MEMORY.md`** (trenutno stanje, odluke, šta je urađeno). Posle svake izmene upiši je tamo (pravila na dnu).
+**Na početku svake sesije pročitaj `MEMORY.md`** (trenutno stanje, odluke, šta je urađeno) i `docs/Pristupi.md` (kako se rešavaju situacije koje se ponavljaju). Posle svake izmene upiši je tamo (pravila na dnu).
 
 ## Tok rada vlasnika
 
@@ -37,11 +37,13 @@ Novi efekat ili tranzicija ide kao preset u `presets/` (vidi postojeće), ne kao
 | `MEMORY.md` | dnevnik odluka i izmena | Claude, posle svake izmene |
 | `docs/Routine King Video Design.md` | **specifikacija**: tok, kadar, efekti, assets, kvalitet, komande | Claude, uz dogovor sa vlasnikom (verzija + red u dnevniku) |
 | `docs/Routine King Design.md` | **glavni brend fajl** v1.9 (boje, fontovi, kruna). Ima prednost nad svim | samo vlasnik |
+| `docs/Pristupi.md` | pristupi po situacijama: stalna pravila vlasnika, sirov snimak sa više pokušaja, reakcija na klip, šum, objava, prelazak na drugi računar | Claude, kad vlasnik potvrdi nov pristup |
 | `rkv.mjs` | CLI, sve komande | Claude |
 | `presets/` | biblioteka efekata, jedan fajl po presetu (`index.mjs` ih učitava sam) | Claude |
 | `lib/brand.mjs`, `lib/render.mjs` | tokeni, kanonska kruna, SVG → PNG, merenje teksta | Claude, pažljivo |
 | `lib/motion.mjs` | pokret (ease, ulaz/izlaz, zamućenje u pokretu), tekst kao putanje, srpski brojevi | Claude |
 | `lib/voice.mjs`, `lib/knocks.py` | `audio` u `edit.json`: glas za mreže (EQ, de-esser, kompresija, −14 LUFS) i udarci van govora (Demucs iz torchaudio, CUDA); zvuk u kešu | Claude |
+| `lib/whisper_reci.py`, `lib/usaglasi.py` | prepis sa vremenima reči za klip bez `.dpxproj`; gde u snimku počinje klip pušten na laptopu | Claude |
 | `lib/quiet.mjs` | `quiet` u `edit.json`: utišavanje pauza govora (mljackanje, klikovi), zvuk u kešu | Claude |
 | `lib/fxkit.mjs` | motion dizajn: puls u ritmu muzike, rafal čestica, sjaj preko oblika | Claude |
 | `lib/figure.mjs` | animirani lik iz highlighta „Klijenti“ (rig, poze, hod, rekviziti) | Claude |
@@ -49,6 +51,7 @@ Novi efekat ili tranzicija ide kao preset u `presets/` (vidi postojeće), ne kao
 | `lib/analyze.mjs` | lice (UltraFace ONNX) i pokret | Claude |
 | `lib/timeline.mjs` | plan: sidra, rezovi, auto raspored, lint | Claude |
 | `lib/graph.mjs`, `lib/layers.mjs` | jedan ffmpeg graf; render slojeva (paralelno, jedan fajl po sekvenci) | Claude |
+| `lib/export.mjs` | komanda `export`: verzije za Instagram i TikTok iz mastera (zvanična ograničenja u zaglavlju) | Claude |
 | `lib/cuts.mjs` | rezovi iz EDL-a ili `scdet` | Claude |
 | `lib/sheet.mjs`, `lib/check.mjs` | `_pregled.png`; provera kvaliteta | Claude |
 | `lib/assets.mjs`, `lib/sfxgen.mjs` | skidanje asseta; generator zvukova | Claude |
@@ -73,6 +76,8 @@ Novi efekat ili tranzicija ide kao preset u `presets/` (vidi postojeće), ne kao
 | `POGRESNA PITANJA/` (u korenu) | klip „Pogrešna pitanja“, isto kao MY OFFER (domaći edit: `audio`, muzika posle uvoda, statične slike, CTA `swipetag`) | vlasnik |
 | `TRENING ZA PSIHU/` (u korenu) | domaći skeč „Trening za psihu“: jedan izvoz (bez titlova i `.dpxproj`), `edit.json` pokazuje na njega; rez na drugu perspektivu 15,9 s | vlasnik |
 | `KAKO SE ZAGREVATI/` (u korenu) | klip „Kako se zagrevati“ (teretana, low row): `Timeline 1.mov` + zaseban WAV (`audio.src`), bez titlova i `.dpxproj` | vlasnik |
+| `NIJE TVOJ POSAO/` (u korenu) | klip „Nije tvoj posao“: sirov snimak sa telefona (bez titlova i `.dpxproj`), `edit.json` ima `remove` i `subs` | vlasnik |
+| `DEBLJI SI NEGO STO MISLIS I IMAS MANJE MISICA NEGO STO MISLIS/` (u korenu) | reakcija „Deblji si nego što misliš“: kopije sa Drive-a (`G:/My Drive/CONTENT/`): sirov snimak 9:38, `reakcija-1.mp4`, `reakcija-2.mp4`; `poslednji-pokusaj.mov` = isečen ispravan pokušaj (`input`) | vlasnik |
 | `MY STORY/` (u korenu) | klip „My story“ koji je vlasnik napravio u korenu; alat ga nalazi i tu (`node rkv.mjs img "MY STORY"`). Može da se premesti u `projekti/` kad nije otvoren | vlasnik |
 
 Fascikla jednog klipa:

@@ -7,6 +7,7 @@ import { loadProject, PROJ_DIR } from './lib/project.mjs';
 import { loadCaptions, transcriptText } from './lib/captions.mjs';
 import { resolveTimeline, planText } from './lib/timeline.mjs';
 import { renderGraph } from './lib/graph.mjs';
+import { exportVariants } from './lib/export.mjs';
 import { makeSheet } from './lib/sheet.mjs';
 import { check } from './lib/check.mjs';
 import { analyze, analysisText } from './lib/analyze.mjs';
@@ -101,6 +102,14 @@ const C = {
     say(`render: izlaz/${p.name}.mp4 (${((Date.now() - t) / 1000).toFixed(1)} s)`);
     say(ch.text);
     void cap;
+  },
+
+  // verzije za Instagram i TikTok, iz mastera skoro bez gubitka
+  async export() {
+    const { p, tl } = await C.plan(true);
+    const master = path.join(p.cacheDir, 'master.mov');
+    await renderGraph(p, tl, { mode: 'master', outFile: master });
+    for (const r of await exportVariants(master, p.outDir, p.name)) say(`${r.pf}: ${path.basename(r.out)}, ${r.mb.toFixed(1)} MB, SSIM prema masteru ${r.ssim.toFixed(4)}`);
   },
 
   async check() {
@@ -240,6 +249,7 @@ const HELP = `Routine King Video · node rkv.mjs <komanda>
   plan <ime>              sidra, rezovi, polozaji, lint (bez rendera)
   preview <ime> [--only N]  nacrt 540p + JEDNA slika izlaz/_pregled.png
   render <ime>            izvoz za objavu + provera kvaliteta (izlaz/izvestaj.txt)
+  export <ime>            verzije za Instagram i TikTok (izlaz/<ime> - <platforma>.mp4)
   check <ime>             samo provera kvaliteta
   fx [ime]                presetovi / parametri jednog
   try <efekat.json>       brza proba efekta na test kadru (projekti/_try)

@@ -5,7 +5,7 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 ## Trenutno stanje
 
 - **Faza:** alat `rkv.mjs` radi od početka do kraja (testirano 06. 11. 2026). Čeka se prvi pravi klip („Atomic Habits“).
-- **Komande:** `new`, `captions`, `analyze`, `img`, `plan`, `preview [--only N]`, `render`, `check`, `fx`, `try`, `asset` (book, image, sfx, get, icon, url, list), `sfx-gen`.
+- **Komande:** `new`, `captions`, `analyze`, `img`, `plan`, `preview [--only N]`, `render`, `export`, `check`, `fx`, `try`, `asset` (book, image, sfx, get, icon, url, list), `sfx-gen`.
 - **Presetovi:**
   - slojevi: `title`, `label`, `keyword`, `number`, `list`, `card` (sa `crop`), `beforeafter` (split, slide), `spotlight`, `figure` (lik iz highlighta, 9 scena), `kinetic`, `habitgrid`;
   - tranzicije: `crossfade`, `push`, `slide`, `zoom`, `whip`, `dip`, `crown-wipe`;
@@ -43,6 +43,8 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 
 ## Sledeći koraci
 
+0. „DEBLJI SI NEGO ŠTO MISLIŠ“ v3 odobren, verzije za Instagram i TikTok na Drive-u.
+0. „NIJE TVOJ POSAO“ v4 odobren, verzije za Instagram i TikTok napravljene (nesigurne reči u titlu: „frkiljisanje“ 8,6 s, „poboljšaj“ 45,7 s).
 0. „KAKO SE ZAGREVATI“: v6 čeka pregled (originalni glas, titlovi bez zvezdice, sa strane krupno „***25kg“).
 0. „TRENING ZA PSIHU“ v2 čeka pregled vlasnika.
 0. „POGRESNA PITANJA“ v4 (natpis na uvodu sa treptanjem) čeka pregled vlasnika.
@@ -63,6 +65,16 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 
 | Datum | Odluka |
 |---|---|
+| 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ v3 odobren („odlični“); verzije za Instagram i TikTok na Drive. Pristupi se dokumentuju i idu na GitHub, da rad na drugom računaru bude isti. |
+| 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ v3: samo u uvodu vlasnik malo desnije od klipa (lice slobodnije), ostali kadrovi isti; pozadinski šum uvek regulisati, i u pauzama na samom kraju. |
+| 25. 12. 2026. | **Tagline je uvek „Rekao sam svoje.“** (nikad „sve“ u titlu), za sve klipove. Na njemu trenutan jači zum na lice. |
+| 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ v2: prvi klip malo veći; rez na „65 kg“ pre nego što podigne obrvu; klip nestaje čim klikne space; bez šuštanja pre govora; bez reza između „manje da jedeš“ i „Rekao sam svoje“ i malo duži kraj. |
+| 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ: vlasnik je namerno desno u kadru i gleda laptop; klip reakcije (onaj od 2,2 MB) dole levo, skoro uz ivicu, preko laptopa, iznad natpis „odgledaj klip do kraja“. Kad se reakcija završi, klip nestaje i kadar se zumom pomera na vlasnika. Drugi klip kao dodatni primer, sa napomenom sa zvezdicom (još jedan primer, ima ih mali milion). Titlovi sa zlatnom rečju. Agent sam bira ispravan pokušaj iz sirovog snimka (poslednji). |
+| 24. 12. 2026. | NIJE TVOJ POSAO v4 „odlično“. Za objavu: posebne verzije za Instagram i TikTok u najboljem kvalitetu, na Drive u `CONTENT/<klip>/` (disk G:). |
+| 24. 12. 2026. | NIJE TVOJ POSAO v4: emoji podebljan kao natpis (crni obrub), muzika od 2. sekunde, klip ubrzan na oko 0:59 sa istom visinom glasa. |
+| 24. 12. 2026. | NIJE TVOJ POSAO v3: muzika za nijansu tiša, uvela ruža odmah pored natpisa, završni zum trenutan (bez animacije). |
+| 24. 12. 2026. | Titlovi: boja izgovorene reči svetlija od brend zlatne, radi jasnog kontrasta (`subs` `hlColor`, podrazumevano #FFD84D). |
+| 24. 12. 2026. | NIJE TVOJ POSAO: iseći praznine i ponavljanja; titlovi kao pre (`subs`), a izgovorena reč zlatna; `bgmusic`; CTA iznad glave; natpis „Previše si opterećen“ na početku; blagi zum na „Rekao sam svoje“; glas doteran. |
 | 23. 12. 2026. | KAKO SE ZAGREVATI v6: zvezdica nikad u titlu; ispravka je zaseban, primetan tekst sa strane, malo veći („***25kg“). |
 | 23. 12. 2026. | KAKO SE ZAGREVATI v5: bez AI glasa, umeci se previše čuju; greška u izgovoru se rešava zvezdicom u tekstu, „motorne jedinice“ ostaje. |
 | 23. 12. 2026. | KAKO SE ZAGREVATI v3 → v4: „više motornih jedinica“ (AI) zvuči dobro, „25 kg“ slabije; muzika u pozadini ne sme da se prekida na umecima. |
@@ -134,6 +146,13 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 
 | Datum | Klip | Efekti | Napomena |
 |---|---|---|---|
+| 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ (v3) | uvod `zoomin` 1,09× uz levu ivicu (lice oko 50 px desnije), sledeći zum `from` 1,09; `quiet` i oko taglinea, `audio.denoise` 12, `bgmusic` `fadeOut` 0,8 | čeka pregled; prethodni: `izlaz/edit-v2.json` |
+| 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ (v2) | reakcija 0,4 s ranije (zvuk laptopa u snimku kasni za slikom), okvir 572×1050 sa `zoom` 1,1, kraj reakcije na space (13,9 s), `quiet` do prve reči, `bgmusic` od 13,9 s, `zoomin` 2,1× na taglineu; 0:34,7 | čeka pregled; prethodni: `izlaz/edit-v1.json` |
+| 25. 12. 2026. | DEBLJI SI NEGO ŠTO MISLIŠ (v1) | izvor 9:38 → 0:35 (`poslednji-pokusaj.mov` = 512–563 s sirovog snimka); `broll` sa `box` ×2, `sfx` zvuk reakcije (−4 dB, govor utišan ispod), `note` ×2, `zoomin` 1,75× sa `track`, `bgmusic` od 16,0 s, `subs` sa `hl` | reakcija usklađena sa zvukom laptopa u snimku (start 513,5 s); čeka pregled |
+| 24. 12. 2026. | NIJE TVOJ POSAO (v4) | kao v3, `speed` 1,1 (58,9 s), `bgmusic` od 2,0 s, `emoji-uvela-ruza-obrub.png` | 0 dupliranih frejmova; čeka pregled |
+| 24. 12. 2026. | NIJE TVOJ POSAO (v3) | kao v2, `bgmusic` `vol: -3`, `note` sa `emoji` (nov parametar, Noto Emoji), `zoomin` `ramp: 0` | čeka pregled |
+| 24. 12. 2026. | NIJE TVOJ POSAO (v2) | kao v1, izgovorena reč #FFD84D umesto #DEAE45 | čeka pregled |
+| 24. 12. 2026. | NIJE TVOJ POSAO (v1) | sirov snimak 2:22 → 1:04,9 (`remove` ×22); `note` 0–5,4 s (`blink: 3`), `bgmusic` od 5,4 s, `subs` sa `hl` (42 reda, y 1472), `swipetag` 58,6–63,9 s, `zoomin` 1,25× od 64,0 s; `audio` bez `knocks` | provera ✓, −14,1 LUFS; izbačeno i 83–97 s izvornika (ponavlja 61–70 s) |
 | 23. 12. 2026. | KAKO SE ZAGREVATI (v6) | kao v5, `note` „***25kg“ 78 px desno iznad tega (x 766, y 486), 31,7–34,9 s | `izlaz/edit-v5.json` = prethodna |
 | 23. 12. 2026. | KAKO SE ZAGREVATI (v5) | kao v2 + `note` „*zapravo 25 kg“ 31,7–34,9 s ispod titla (44 px, y 1474) | provera ✓, bez AI glasa |
 | 23. 12. 2026. | KAKO SE ZAGREVATI (v4) | kao v3 AI, `glas-ispravka/glas-ai-2.wav` | v3 je prekidala muziku na umecima: umetak uvek mora da ima muziku/prostor iz istog kadra ispod |
@@ -174,6 +193,21 @@ Dnevnik projekta: stanje, odluke, izmene. Pravila vođenja su u `CLAUDE.md` (dno
 | 06. 11. 2026. | MY STORY (v1) | 19: title×4, keyword×4, card×6, number, crown-wipe, list, beforeafter, photo | ceka pregled vlasnika; bez zvuka i endcard-a (pitanje) |
 
 ## Dnevnik
+
+### 25. 12. 2026.
+
+- **`docs/Pristupi.md`**: pristupi po situacijama i šta drugom računaru treba, a nije u repou. Nove skripte `lib/whisper_reci.py` (prepis sa vremenima reči) i `lib/usaglasi.py` (početak klipa sa laptopa po zvuku). Repo je javan, zato pozadinska pesma nije u njemu.
+- **`audio.denoise`** (afftdn pre EQ-a, sa ispravkom kašnjenja od 25 ms), **`zoomin` `from`** (nastavak na prethodni zum bez skoka) i `track` koji van tačaka miruje kao konstanta. Pauze koje ostaju u klipu (npr. oko taglinea) idu u `quiet`, jer kompresija u njima diže šum. Fajlovi: `lib/voice.mjs`, `lib/graph.mjs`, `presets/zoomin.mjs`.
+- **`broll`: `zoom`** (uvećanje sadržaja unutar okvira, isečak po `focus`). Za mini klip koji treba da bude krupniji bez šireg okvira. Fajlovi: `lib/graph.mjs`, `presets/broll.mjs`.
+- **`zoomin` `track` sa nepomičnom tačkom** se piše kao konstanta: dug zbir po frejmovima je obarao zoompan na zumu dužem od oko 7 s. Tako se govornik van sredine kadra dovodi ka sredini (`track: [[t, 0.714, 0.5]]`). Fajl: `lib/graph.mjs`.
+- **Dug sirov snimak sa telefona:** prosek je 30,012 fps, pa svođenje celog snimka (ulazni `-r 30`) posle 9 min pomera sliku oko 0,2 s u odnosu na zvuk. Zato se prvo iseče potreban deo (`-ss`, `setpts=N/30/TB`, `-fps_mode passthrough`) i on je `input`.
+
+### 24. 12. 2026.
+
+- **Nova komanda `export <klip>`**: master skoro bez gubitka (`.kes/master.mov`), pa iz njega Instagram (H.264 do 20 Mbps, nikad preko 25; AAC 128k) i TikTok (H.264 do 35 Mbps; AAC 320k); bez edit lista, closed GOP, faststart. Fajlovi: `lib/export.mjs`, `lib/graph.mjs` (mode `master`), `rkv.mjs`.
+- **Brže ubrzavanje**: `lib/speedup.mjs` ne interpolira delove koje `remove` izbacuje (samo ih prepiše); keš zato zavisi i od `remove`, stari keš i dalje važi. Fajlovi: `lib/speedup.mjs`, `lib/project.mjs`.
+- **`note` sa `emoji`** (PNG iza poslednje reči) i `subs` `hlColor`. Fajlovi: `presets/note.mjs`, `presets/subs.mjs`.
+- **`subs` sa `hl: true`**: izgovorena reč je zlatna; red dobija 4. član sa počecima reči. Za klip „NIJE TVOJ POSAO“, na zahtev vlasnika. Fajl: `presets/subs.mjs`.
 
 ### 23. 12. 2026.
 
